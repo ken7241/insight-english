@@ -1,5 +1,5 @@
-const cache='insight-28d-'+self.registration.scope
-const files=['./','./index.html','./questions.json?v=28d','./manifest.webmanifest','./icon.png']
+const cache='insight-28e-'+self.registration.scope
+const files=['./','./index.html','./questions.json?v=28e','./manifest.webmanifest','./icon.png']
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const store=await caches.open(cache)
  await store.addAll(files.map(f=>new Request(new URL(f,self.registration.scope),{cache:'reload'})))
