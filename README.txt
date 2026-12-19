@@ -1,6 +1,6 @@
 Vision Quest Insight 英語文法トレーニング
 
-内容：Chapter 1〜4、全130問（アップロードされた解答例・別解PDFから抽出）
+内容：Chapter 1〜4、全572問（アップロードされた解答例・別解PDFから抽出）
 
 iPhoneでホーム画面アプリとして使う手順：
 1. このフォルダの中身を、HTTPS対応の静的サイトとして公開する（例：GitHub Pages / Netlify）。

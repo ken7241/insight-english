@@ -1,1 +1,4998 @@
-[{"id": "1-1-1", "chapter": 1, "prompt": "父はよくネットで買い物をする。", "answers": ["My father often shops online."]}, {"id": "1-1-2", "chapter": 1, "prompt": "地球は太陽の周りを回っている。", "answers": ["The Earth goes around the Sun.", "The Earth moves around the Sun.", "The Earth revolves around the Sun."]}, {"id": "1-1-3", "chapter": 1, "prompt": "ペットの世話は子どもに責任感を教える。", "answers": ["Caring for pets teaches children responsibility."]}, {"id": "1-2", "chapter": 1, "prompt": "コンサートは６時半から始まる。", "answers": ["The concert starts at six thirty.", "The concert begins at six thirty."]}, {"id": "1-3-1", "chapter": 1, "prompt": "その女性は花に水をやっている。", "answers": ["The woman is watering some flowers.", "The woman is taking care of some flowers."]}, {"id": "1-3-2", "chapter": 1, "prompt": "ケンはいつも自転車で通学しているが，雨が降っているので今日はバスに乗って いる。", "answers": ["Ken usually goes to school by bike, but today he is on the bus because it is raining.", "Ken usually rides to school by bike, but today he is on the bus because it is raining.", "Ken usually commutes to school by bike, but today he is on the bus because it is raining."]}, {"id": "1-4", "chapter": 1, "prompt": "その留学生はトム・ホランドにちょっと似ている。", "answers": ["The international student resembles Tom Holland a bit.", "The international student looks like Tom Holland a bit."]}, {"id": "1-5", "chapter": 1, "prompt": "プラスチックごみが環境を破壊している。", "answers": ["Plastic waste is damaging the environment.", "Plastic waste is destroying the environment."]}, {"id": "1-6", "chapter": 1, "prompt": "その２人は来年結婚する。", "answers": ["The couple are getting married next year.", "The couple is getting married next year.", "The couple will get married next year."]}, {"id": "1-7-1", "chapter": 1, "prompt": "おととしの夏，家族で富士山に登った。", "answers": ["I climbed Mt. Fuji with my family two summers ago.", "I hiked Mt. Fuji with my family two summers ago.", "I went up Mt. Fuji with my family two summers ago."]}, {"id": "1-7-2", "chapter": 1, "prompt": "小学生の時，１年間東京に住んでいたことがある。", "answers": ["I lived in Tokyo for a year when I was in elementary school.", "I stayed in Tokyo for a year when I was in elementary school.", "I spent a year in Tokyo when I was in elementary school."]}, {"id": "1-8", "chapter": 1, "prompt": "友人が電話した時，サラは図書館で勉強していた。", "answers": ["Sara was studying in the library when her friend called her.", "Sara was studying in the library when her friend phoned her.", "Sara was studying in the library when her friend rang her."]}, {"id": "1-9-1", "chapter": 1, "prompt": "自動運転車は交通をより安全にするだろう。", "answers": ["Self-driving cars will make transportation safer."]}, {"id": "1-9-2", "chapter": 1, "prompt": "「裕子おばさんが 3 時にここに来るから，早く帰って来なさい。 」 「わかった。その時までには帰るよ。 」", "answers": ["“Aunt Yuko will be here at 3:00. Come home early.”", "“Aunt Yuko will come here at 3:00.", "“Aunt Yuko will arrive here at 3:00.", "“OK. I’ll be back by then.”", "“OK. I’ll be home by then.”"]}, {"id": "1-9-3", "chapter": 1, "prompt": "「7 時まで図書館で勉強する予定なんだ。」「そうなの？」", "answers": ["“I’m going to study in the library until 7:00.” “Are you?”"]}, {"id": "1-10", "chapter": 1, "prompt": "土曜日の午後，私たちはビーチの清掃をしているだろう。", "answers": ["We will be cleaning up the beach on Saturday afternoon.", "We will be clearing up the beach on Saturday afternoon."]}, {"id": "1-11", "chapter": 1, "prompt": "映画が始まろうとしていて，人々が席に着いているところだ。", "answers": ["The movie is about to start and people are taking their seats.", "The movie is about to begin and people are taking their seats."]}, {"id": "1-12", "chapter": 1, "prompt": "ここ数年で私たちの生活様式はずいぶん変わった。", "answers": ["Our way of life has changed a lot in the last few years.", "Our way of life has been changing a lot in the last few years."]}, {"id": "1-13-1", "chapter": 1, "prompt": "その話は前に聞いたことがある。", "answers": ["I have heard that story before."]}, {"id": "1-13-2", "chapter": 1, "prompt": "何度か東京に行ったことがある。", "answers": ["I have been to Tokyo several times.", "I have visited Tokyo several times.", "I have traveled to Tokyo several times."]}, {"id": "1-14", "chapter": 1, "prompt": "ケンとは小学校で一緒だった頃からの付き合いだ。", "answers": ["I have known Ken since we were in elementary school together."]}, {"id": "1-15", "chapter": 1, "prompt": "私は８年間，英語を習っている。", "answers": ["I have been learning English for eight years.", "I have been studying English for eight years.", "I have been practicing English for eight years."]}, {"id": "1-16-1", "chapter": 1, "prompt": "駅に着いた時には，電車はすでに出発してしまっていた。", "answers": ["The train had already left when I got to the station.", "The train had already gone when I got to the station.", "The train had already departed when I got to the station."]}, {"id": "1-16-2", "chapter": 1, "prompt": "昨年ニューヨークに行くまで，ミュージカルを見たことがなかった。", "answers": ["I had never seen a musical until I went to New York last year.", "I had never watched a musical until I went to New York last year."]}, {"id": "1-17", "chapter": 1, "prompt": "駅に着いた時，家にスマートフォンを忘れてきたことに気がついた。", "answers": ["When I got to the station, I realized that I had left my smartphone at home.", "When I got to the station, I noticed that I had left my smartphone at home."]}, {"id": "1-18", "chapter": 1, "prompt": "今朝から雨が降っていたが，今はやんでいる。", "answers": ["It had been raining since this morning, but now it has stopped.", "It had been pouring since this morning, but now it has stopped."]}, {"id": "1-19", "chapter": 1, "prompt": "君が来るまでには宿題を終えているだろう。", "answers": ["I will have finished my homework by the time you come over.", "I will have done my homework by the time you come over.", "I will have completed my homework by the time you come over."]}, {"id": "1-20-1", "chapter": 1, "prompt": "近頃，ネットショッピングがますます人気になってきている。", "answers": ["Lately, online shopping has become more and more popular.", "Recently, online shopping has become more and more popular."]}, {"id": "1-20-2", "chapter": 1, "prompt": "近頃，ネットショッピングがますます人気になってきている。", "answers": ["These days, online shopping is becoming more and more popular."]}, {"id": "1-20-3", "chapter": 1, "prompt": "これまでのところ，そのシリーズは３話見た。", "answers": ["I have watched three episodes of the series so far.", "I have seen three episodes of the series so far."]}, {"id": "1-21", "chapter": 1, "prompt": "私は先月，テニスを始めたばかりだ。", "answers": ["I just started playing tennis last month.", "I just began playing tennis last month."]}, {"id": "1-22", "chapter": 1, "prompt": "ホテルに着いたらメッセージを送ります。", "answers": ["I will text you when I get to the hotel.", "I will text you when I arrive at the hotel.", "I will text you after I get to the hotel.", "I will text you as soon as I get to the hotel."]}, {"id": "1-23", "chapter": 1, "prompt": "雨がやむまでここで待つつもりです。", "answers": ["I’ll wait here until the rain stops.", "I’ll wait here till the rain stops."]}, {"id": "1-24", "chapter": 1, "prompt": "両親と相談し次第，私の決断をお知らせします。", "answers": ["I’ll let you know my decision as soon as I have talked to my parents.", "I’ll let you know my decision after I have talked to my parents.", "I’ll let you know my decision when I have talked to my parents."]}, {"id": "1-25", "chapter": 1, "prompt": "車の代わりに公共交通機関を利用すれば，二酸化炭素の排出の削減に貢献でき る。", "answers": ["If we use public transportation instead of cars, we can help to reduce CO2 emissions.", "By using public transportation instead of cars, we can help to reduce CO2 emissions."]}, {"id": "1-26", "chapter": 1, "prompt": "誰が送ったのかわからなければ，ファイルを開けるべきではない。", "answers": ["You should not open a file unless you know who sent it.", "You should not open a file unless you are sure who sent it.", "You should not open a file if you don’t know who sent it.", "You should not open a file without knowing who sent it."]}, {"id": "1-27", "chapter": 1, "prompt": "すみませんが，いつ公演が始まるか教えていただけますか。", "answers": ["Excuse me, could you tell me when the performance will start?", "Excuse me, could you tell me when the performance will begin?"]}, {"id": "1-28", "chapter": 1, "prompt": "ケンが今夜，パーティーに来るかどうかわからない。", "answers": ["I don’t know if Ken will come to the party tonight.", "I don’t know whether Ken is coming to the party tonight."]}, {"id": "1-29-1", "chapter": 1, "prompt": "私が陸上部に入部してから 3 か月がたった。", "answers": ["Three months have passed since I joined the track and field team.", "Three months have passed since I became a member of the track and field team."]}, {"id": "1-29-2", "chapter": 1, "prompt": "私が陸上部に入部してから 3 か月がたった。", "answers": ["It has been three months since I joined the track and field team."]}, {"id": "1-30", "chapter": 1, "prompt": "祖父が亡くなって 3 年になる。", "answers": ["My grandfather has been dead for three years."]}, {"id": "1-31", "chapter": 1, "prompt": "サラは怒るだろうと思ったけれど，理解して私の間違いを許してくれた。", "answers": ["I thought Sara would be angry, but she understood and forgave my mistake."]}, {"id": "2-32", "chapter": 2, "prompt": "英語は国際語として広く使われている。", "answers": ["English is widely used as an international language."]}, {"id": "2-33-1", "chapter": 2, "prompt": "多くの仕事が人工知能に取って代わられるだろう。", "answers": ["Many jobs will be replaced by AI.", "Many jobs will be taken over by AI."]}, {"id": "2-33-2", "chapter": 2, "prompt": "個人情報が盗まれるかもしれない。", "answers": ["Personal information may be stolen.", "Personal information might be stolen.", "Personal information could be stolen."]}, {"id": "2-33-3", "chapter": 2, "prompt": "プラスチック製品はリサイクルされるべきだ。", "answers": ["Plastics should be recycled.", "Plastics must be recycled."]}, {"id": "2-34", "chapter": 2, "prompt": "新しいバージョンがリリースされたところだ。", "answers": ["A new version has been released."]}, {"id": "2-35", "chapter": 2, "prompt": "生徒の生活習慣についての調査が行われている。", "answers": ["A survey of student lifestyles is being conducted."]}, {"id": "2-36", "chapter": 2, "prompt": "ケンはサッカーがとても上手なので，友達から尊敬されている。", "answers": ["Ken is looked up to by his friends because he is really good at playing soccer."]}, {"id": "2-37", "chapter": 2, "prompt": "校庭の草花は児童によって世話されている。", "answers": ["Plants and flowers in the schoolyard are taken care of by the students."]}, {"id": "2-38", "chapter": 2, "prompt": "今日の試合は雨のため中止になった。", "answers": ["Today’s game was called off because of rain."]}, {"id": "2-39-1", "chapter": 2, "prompt": "ハイカーたちは吹雪に見舞われ，近くの山小屋に避難しなければならなかった。", "answers": ["The hikers were caught in a snowstorm and had to take shelter in a nearby cabin."]}, {"id": "2-39-2", "chapter": 2, "prompt": "「どうして遅れたの？」「乗っていたバスが渋滞に巻き込まれたんだ。」", "answers": ["“How come you were late?” “My bus got caught in traffic.”", "“How come you were late?” “My bus got stuck in traffic.”"]}, {"id": "2-40", "chapter": 2, "prompt": "その道は，秋になると落ち葉で覆われて美しく見える。", "answers": ["The path looks beautiful when it is covered with fallen leaves in the fall."]}, {"id": "2-41", "chapter": 2, "prompt": "先生がおもしろい冗談を言うと，教室は笑いに包まれた。", "answers": ["The classroom was filled with laughter when the teacher told a funny joke."]}, {"id": "2-42-1", "chapter": 2, "prompt": "ブラジルは，その豊かな生物多様性で広く知られている。", "answers": ["Brazil is widely known for its rich biodiversity.", "Brazil is well known for its rich biodiversity."]}, {"id": "2-42-2", "chapter": 2, "prompt": "ケンはクラスメートに学校でいちばんおもしろい生徒として知られている。", "answers": ["Ken is known to his classmates as the funniest student in school."]}, {"id": "2-43", "chapter": 2, "prompt": "間もなく開演です。ご着席ください。", "answers": ["The show is about to begin. Please be seated."]}, {"id": "2-44", "chapter": 2, "prompt": "天候不良のため，フライトが１時間遅れている。", "answers": ["The flight has been delayed for an hour due to bad weather."]}, {"id": "2-45", "chapter": 2, "prompt": "私は小さな町で生まれ育ったので，そこにいる人をみんな知っていた。", "answers": ["I was born and raised in a small town, so I knew everyone there."]}, {"id": "2-46", "chapter": 2, "prompt": "サッカー選手が試合中に，けがをした。", "answers": ["A soccer player was injured during the game.", "A soccer player got injured during the game."]}, {"id": "2-47", "chapter": 2, "prompt": "ポール・ウォーカーは 2013 年に車の事故で亡くなった。", "answers": ["Paul Walker was killed in a car accident in 2013."]}, {"id": "3-48", "chapter": 3, "prompt": "学校は，男女平等について生徒に教えなければならない。", "answers": ["Schools must teach students about gender equality."]}, {"id": "3-49", "chapter": 3, "prompt": "ごみのポイ捨てをしてはいけないことは誰もがわかっている。", "answers": ["Everyone knows that they must not litter.", "Everyone knows that they should not litter."]}, {"id": "3-50-1", "chapter": 3, "prompt": "地球温暖化を止めなければならない。", "answers": ["We have to stop global warming.", "We need to stop global warming."]}, {"id": "3-50-2", "chapter": 3, "prompt": "その女性は重いスーツケースを階段の上まで運ばなければならなかった。", "answers": ["The woman had to carry a heavy suitcase up the stairs.", "The woman needed to carry a heavy suitcase up the stairs."]}, {"id": "3-51", "chapter": 3, "prompt": "自分に自信を持つために高価な服を買う必要はない。", "answers": ["We don’t have to buy expensive clothes to feel confident about ourselves."]}, {"id": "3-52", "chapter": 3, "prompt": "サラはあと少し勉強しさえすれば，試験に合格するだろう。", "answers": ["Sara only has to study a little more, and she’ll pass the test."]}, {"id": "3-53", "chapter": 3, "prompt": "環境のためにエネルギーを節約すべきだ。", "answers": ["We should save energy for the sake of the environment.", "We ought to save energy for the sake of the environment.", "We must save energy for the sake of the environment.", "We need to save energy for the sake of the environment."]}, {"id": "3-54", "chapter": 3, "prompt": "プラスチック製のストローは海洋生物に害を与えかねないので使うべきではな い。", "answers": ["We should not use plastic straws because they can harm marine life.", "We ought not to use plastic straws because they can harm marine life.", "We must not use plastic straws because they can harm marine life."]}, {"id": "3-55-1", "chapter": 3, "prompt": "その男性はダイエット中なのでどうしてもそのケーキを食べようとしない。", "answers": ["The man won’t eat that cake because he is on a diet.", "The man will not eat that cake because he is on a diet.", "The man refuses to eat that cake because he is on a diet."]}, {"id": "3-55-2", "chapter": 3, "prompt": "その女性は部屋に入ろうとしたが，ドアがどうしても開かなかった。", "answers": ["The woman tried to enter the room, but the door wouldn’t open.", "The woman tried to enter the room, but the door would not open.", "The woman tried to enter the room, but the door refused to open."]}, {"id": "3-56-1", "chapter": 3, "prompt": "遅れるかもしれないので，先に始めておいてください。", "answers": ["I may be late, so please start without me.", "I might be late, so please start without me."]}, {"id": "3-56-2", "chapter": 3, "prompt": "彼のご冥福をお祈りします（彼が安らかに眠れますように）。", "answers": ["May he rest in peace."]}, {"id": "3-57", "chapter": 3, "prompt": "彼女は今，学校を出たところだから，7 時までには帰宅しているはずだ。", "answers": ["She has just left school, so she should be home by seven."]}, {"id": "3-58", "chapter": 3, "prompt": "その女性はカフェで友達を待っているに違いない。", "answers": ["The woman must be waiting for her friends at the café."]}, {"id": "3-59", "chapter": 3, "prompt": "牛肉を食べる量を減らすと温室効果ガスの排出量を減らせるというのは本当だ ろうか。", "answers": ["Can it be true that eating less beef can reduce greenhouse gas emissions?"]}, {"id": "3-60", "chapter": 3, "prompt": "その話が本当のはずがない。私は信じない。", "answers": ["The story can’t be true. I don’t believe it.", "The story cannot be true. I don’t believe it."]}, {"id": "3-61", "chapter": 3, "prompt": "客がショッピングモールの駐車場代を支払う必要はない。", "answers": ["Customers need not pay for the parking at the mall."]}, {"id": "3-62", "chapter": 3, "prompt": "よくもまあ私の許可なく彼女はあの写真を投稿できるね。", "answers": ["How dare she post that photo without my permission?"]}, {"id": "3-63", "chapter": 3, "prompt": "クラスの前で発表する前に緊張するのは当然だ。", "answers": ["It is natural that we should feel [get] nervous before giving a presentation in front of the class.", "It is natural that we would feel [get] nervous before giving a presentation in front of the class.", "It is normal that we should feel [get] nervous before giving a presentation in front of the class.", "It is normal that we would feel [get] nervous before giving a presentation in front of the class."]}, {"id": "3-64", "chapter": 3, "prompt": "アナン先生は私がオンラインの英語レッスンを受けたらと提案している。", "answers": ["Ms. Annan suggests that I should take online English lessons.", "Ms. Annan proposes that I should take online English lessons.", "Ms. Annan recommends that I should take online English lessons.", "Ms. Annan advises that I should take online English lessons.", "Ms. Annan advises me to take online English lessons."]}, {"id": "3-65", "chapter": 3, "prompt": "以前は家族と映画を見に行ったものです。", "answers": ["I used to go to the movies with my family."]}, {"id": "3-66", "chapter": 3, "prompt": "週末になると，友達とよく公園で遊んでいた。", "answers": ["My friends and I would often hang out at the park on weekends."]}, {"id": "3-67-1", "chapter": 3, "prompt": "後で雨が降るかもしれないから，傘を持って行ったほうがいい。", "answers": ["You had better take your umbrella because it might rain later."]}, {"id": "3-67-2", "chapter": 3, "prompt": "今夜は夜更かししないほうがいい。", "answers": ["You had better not stay up late tonight."]}, {"id": "3-68-1", "chapter": 3, "prompt": "「勉強中はむしろ音楽を聴きたい。そのほうが集中できる。」「本当に？」", "answers": ["“I would rather listen to music while studying. It helps me concentrate.”", "“Are you sure?”"]}, {"id": "3-68-2", "chapter": 3, "prompt": "個人的なことなので，その質問には答えたくありません。", "answers": ["I would rather not answer that question because it’s personal."]}, {"id": "3-69", "chapter": 3, "prompt": "彼女はカラオケに行くよりも，テスト勉強をしたいと言っていた。", "answers": ["She said she would rather study for the test than go to karaoke.", "She said she would rather prepare for the test than go to karaoke."]}, {"id": "3-70", "chapter": 3, "prompt": "彼女に何かいいことがあったに違いない。", "answers": ["Something good must have happened to her."]}, {"id": "3-71", "chapter": 3, "prompt": "ケンはバスに乗り遅れたのかもしれない。", "answers": ["Ken may have missed the bus.", "Ken might have missed the bus."]}, {"id": "3-72", "chapter": 3, "prompt": "授業の後，傘を手に取った覚えがあるので，学校に置き忘れたはずはない。", "answers": ["I can’t have left my umbrella at school because I remember taking it with me after class.", "I couldn’t have left my umbrella at school because I remember taking it with me after class."]}, {"id": "3-73-1", "chapter": 3, "prompt": "前回の授業の復習をしておくべきだった。", "answers": ["I should have reviewed the previous lesson."]}, {"id": "3-73-2", "chapter": 3, "prompt": "夜遅くまで YouTube の動画を見るべきではなかった。", "answers": ["I should not have stayed up late watching YouTube videos."]}, {"id": "3-74", "chapter": 3, "prompt": "テストは思っていたより簡単だったので，心配する必要はなかった。", "answers": ["I need not have worried about the test because it was easier than I had expected."]}, {"id": "3-75-1", "chapter": 3, "prompt": "私はどうしても過去のことを考えてしまう。", "answers": ["I can’t help thinking about the past.", "I can’t help thinking of the past."]}, {"id": "3-75-2", "chapter": 3, "prompt": "来週の修学旅行が楽しみで仕方ない。", "answers": ["I can’t help but feel excited about the school trip next week.", "I cannot help but feel excited about the school trip next week."]}, {"id": "3-76", "chapter": 3, "prompt": "車を運転するときは，いくら注意してもし過ぎることはない。", "answers": ["You cannot be too careful when driving.", "You cannot be too cautious when driving."]}, {"id": "3-77", "chapter": 3, "prompt": "たくさん練習してきたので，おそらくディベート大会で勝てるだろう。", "answers": ["We have practiced a lot, so we may well win the debate competition.", "We have practiced a lot, so we might well win the debate competition."]}, {"id": "3-78", "chapter": 3, "prompt": "外は雨が降っているので，屋内で過ごすのがいいかもしれない。", "answers": ["It’s raining outside, so we may as well stay indoors.", "It’s raining outside, so we might as well stay indoors."]}, {"id": "4-79-1", "chapter": 4, "prompt": "もしタイムマシンを持っていれば，私は過去へ行くだろう。", "answers": ["If I had a time machine, I would go back in time.", "If I had a time machine, I could go back in time."]}, {"id": "4-79-2", "chapter": 4, "prompt": "もしあなたが日本の首相ならば，何をしますか。", "answers": ["If you were the Prime Minister of Japan, what would you do?", "If you became the Prime Minister of Japan, what would you do?"]}, {"id": "4-80", "chapter": 4, "prompt": "もし時間通りに到着していたら，私たちはバスに間に合っただろうに。", "answers": ["If we had arrived on time, we could have caught the bus.", "If we had arrived on time, we would have caught the bus."]}, {"id": "4-81", "chapter": 4, "prompt": "もし電車に乗り遅れていなかったら，今頃パーティーに参加しているのに。", "answers": ["If I hadn’t missed the train, I would be at the party now.", "If I hadn’t missed the train, I could be at the party now."]}, {"id": "4-82", "chapter": 4, "prompt": "もしその宝くじに当たったら何を買いますか。", "answers": ["What would you buy if you were to win the lottery?", "What would you buy if you happened to win the lottery?"]}, {"id": "4-83", "chapter": 4, "prompt": "もし気が変われば，私に知らせてください。", "answers": ["If you should change your mind, please let me know."]}, {"id": "4-84-1", "chapter": 4, "prompt": "絵がもっと上手ならよいのですが。", "answers": ["I wish I were better at drawing.", "I wish I was better at drawing."]}, {"id": "4-84-2", "chapter": 4, "prompt": "中間テストに向けてもっと勉強しておけばよかった。", "answers": ["I wish I had studied harder for the midterm test."]}, {"id": "4-85-1", "chapter": 4, "prompt": "いつかイギリスを訪れることができればと思います。", "answers": ["I wish I could visit the UK someday."]}, {"id": "4-85-2", "chapter": 4, "prompt": "友達とコンサートに行くのを両親が許してくれればいいのに。", "answers": ["I wish my parents would let me go to the concert with my friends."]}, {"id": "4-86-1", "chapter": 4, "prompt": "もっとダンスの練習をする時間があればなあ！", "answers": ["If only I had more time to practice dancing!"]}, {"id": "4-86-2", "chapter": 4, "prompt": "もっと早く家を出ていれば！", "answers": ["If only I had left home earlier!"]}, {"id": "4-87", "chapter": 4, "prompt": "サプライズパーティーのことは誰にも言わないでほしい。", "answers": ["I’d rather you didn’t tell anyone about the surprise party."]}, {"id": "4-88-1", "chapter": 4, "prompt": "まるで図書館にいるかのようにカフェで勉強する人がいる。", "answers": ["Some people study in a café as if they were in a library.", "Some people study in a café as though they were in a library."]}, {"id": "4-88-2", "chapter": 4, "prompt": "彼はまるで何事もなかったかのように振る舞った。", "answers": ["He behaved as if nothing had happened.", "He behaved as though nothing had happened."]}, {"id": "4-89", "chapter": 4, "prompt": "私の犬は，私が出かけようとしているのを知っているかのようにドアのそばで 待つ。", "answers": ["My dog waits by the door as if he knows I’m about to leave.", "My dog waits by the door as though he knows I’m about to leave."]}, {"id": "4-90-1", "chapter": 4, "prompt": "私たちは自分たちの将来の職業について考え始めてもいい頃だ。", "answers": ["It’s time we started to think about our future careers.", "It’s time we began to think about our future careers."]}, {"id": "4-90-2", "chapter": 4, "prompt": "母さんが怒り出す前に，そろそろ部屋を掃除しなさい。", "answers": ["It’s about time you cleaned up your room before Mom gets angry.", "It’s about time you cleared up your room before Mom gets angry."]}, {"id": "4-90-3", "chapter": 4, "prompt": "世界のリーダーたちが気候変動に対してとっくに行動を起こしてもよい時だ。", "answers": ["It’s high time world leaders took action against climate change."]}, {"id": "4-91", "chapter": 4, "prompt": "もしインターネットがなければ，大量の情報を入手するのは難しいだろう。", "answers": ["If it were not for the internet [the Internet], it would be difficult to access a great deal of information.", "If there were no internet [the Internet], it would be difficult to access a great deal of information.", "If we didn’t have the internet [the Internet], it would be difficult to access a great deal of information."]}, {"id": "4-92", "chapter": 4, "prompt": "もし徳川家康がいなかったら，今，大阪が日本の首都になっているかもしれない。", "answers": ["If it had not been for Tokugawa Ieyasu, Osaka might be the capital of Japan now.", "If it had not been for Tokugawa Ieyasu, Osaka could be the capital of Japan now."]}, {"id": "4-93", "chapter": 4, "prompt": "あの経験がなかったら，私の人生は違っていたと思います。", "answers": ["Without that experience, my life would have been different.", "Without that experience, my life could have been different."]}, {"id": "4-94", "chapter": 4, "prompt": "もっと勇気があったなら，彼女をダンスに誘えたかもしれない。", "answers": ["With more courage, I could have asked her to dance.", "With more courage, I might have asked her to dance."]}, {"id": "4-95-1", "chapter": 4, "prompt": "もっと背が高ければ，いちばん上の棚に手が届くのですが。", "answers": ["Were I taller, I could reach the top shelf."]}, {"id": "4-95-2", "chapter": 4, "prompt": "君の誕生日だと知っていたら，私たちは君にケーキを焼いてあげたのに。", "answers": ["Had we known it was your birthday, we would have baked you a cake."]}, {"id": "4-95-3", "chapter": 4, "prompt": "明日，万一雨が降ったら，屋外の予定を中止しなければならない。", "answers": ["Should it rain tomorrow, we’ll have to cancel our outdoor plans."]}, {"id": "4-96", "chapter": 4, "prompt": "私たちはバスに間に合うように早く出発した。そうでなかったならバスに乗り 遅れていただろう。", "answers": ["We left early to catch the bus. Otherwise we would have missed it."]}, {"id": "4-97", "chapter": 4, "prompt": "もしあなたの立場だったなら，友達に遅刻したことを謝ったでしょう。", "answers": ["In your place, I would have apologized to my friend for being late.", "In your position, I would have apologized to my friend for being late."]}, {"id": "4-98", "chapter": 4, "prompt": "分別のある人なら公共の場でポイ捨てはしない。", "answers": ["A sensible person would not litter in public."]}, {"id": "4-99", "chapter": 4, "prompt": "彼女が話すのを聞くと，彼女が何年もフランスに住んでいたと思うだろう。", "answers": ["To hear her speak, you would think she lived in France for years.", "To hear her talk, you would think she lived in France for years."]}]
+[
+  {
+    "id": "1-1-1",
+    "chapter": 1,
+    "prompt": "父はよくネットで買い物をする。",
+    "answers": [
+      "My father often shops online."
+    ]
+  },
+  {
+    "id": "1-1-2",
+    "chapter": 1,
+    "prompt": "地球は太陽の周りを回っている。",
+    "answers": [
+      "The Earth goes around the Sun.",
+      "The Earth moves around the Sun.",
+      "The Earth revolves around the Sun."
+    ]
+  },
+  {
+    "id": "1-1-3",
+    "chapter": 1,
+    "prompt": "ペットの世話は子どもに責任感を教える。",
+    "answers": [
+      "Caring for pets teaches children responsibility."
+    ]
+  },
+  {
+    "id": "1-2",
+    "chapter": 1,
+    "prompt": "コンサートは６時半から始まる。",
+    "answers": [
+      "The concert starts at six thirty.",
+      "The concert begins at six thirty."
+    ]
+  },
+  {
+    "id": "1-3-1",
+    "chapter": 1,
+    "prompt": "その女性は花に水をやっている。",
+    "answers": [
+      "The woman is watering some flowers.",
+      "The woman is taking care of some flowers."
+    ]
+  },
+  {
+    "id": "1-3-2",
+    "chapter": 1,
+    "prompt": "ケンはいつも自転車で通学しているが，雨が降っているので今日はバスに乗って いる。",
+    "answers": [
+      "Ken usually goes to school by bike, but today he is on the bus because it is raining.",
+      "Ken usually rides to school by bike, but today he is on the bus because it is raining.",
+      "Ken usually commutes to school by bike, but today he is on the bus because it is raining."
+    ]
+  },
+  {
+    "id": "1-4",
+    "chapter": 1,
+    "prompt": "その留学生はトム・ホランドにちょっと似ている。",
+    "answers": [
+      "The international student resembles Tom Holland a bit.",
+      "The international student looks like Tom Holland a bit."
+    ]
+  },
+  {
+    "id": "1-5",
+    "chapter": 1,
+    "prompt": "プラスチックごみが環境を破壊している。",
+    "answers": [
+      "Plastic waste is damaging the environment.",
+      "Plastic waste is destroying the environment."
+    ]
+  },
+  {
+    "id": "1-6",
+    "chapter": 1,
+    "prompt": "その２人は来年結婚する。",
+    "answers": [
+      "The couple are getting married next year.",
+      "The couple is getting married next year.",
+      "The couple will get married next year."
+    ]
+  },
+  {
+    "id": "1-7-1",
+    "chapter": 1,
+    "prompt": "おととしの夏，家族で富士山に登った。",
+    "answers": [
+      "I climbed Mt. Fuji with my family two summers ago.",
+      "I hiked Mt. Fuji with my family two summers ago.",
+      "I went up Mt. Fuji with my family two summers ago."
+    ]
+  },
+  {
+    "id": "1-7-2",
+    "chapter": 1,
+    "prompt": "小学生の時，１年間東京に住んでいたことがある。",
+    "answers": [
+      "I lived in Tokyo for a year when I was in elementary school.",
+      "I stayed in Tokyo for a year when I was in elementary school.",
+      "I spent a year in Tokyo when I was in elementary school."
+    ]
+  },
+  {
+    "id": "1-8",
+    "chapter": 1,
+    "prompt": "友人が電話した時，サラは図書館で勉強していた。",
+    "answers": [
+      "Sara was studying in the library when her friend called her.",
+      "Sara was studying in the library when her friend phoned her.",
+      "Sara was studying in the library when her friend rang her."
+    ]
+  },
+  {
+    "id": "1-9-1",
+    "chapter": 1,
+    "prompt": "自動運転車は交通をより安全にするだろう。",
+    "answers": [
+      "Self-driving cars will make transportation safer."
+    ]
+  },
+  {
+    "id": "1-9-2",
+    "chapter": 1,
+    "prompt": "「裕子おばさんが 3 時にここに来るから，早く帰って来なさい。 」 「わかった。その時までには帰るよ。 」",
+    "answers": [
+      "“Aunt Yuko will be here at 3:00. Come home early.”",
+      "“Aunt Yuko will come here at 3:00.",
+      "“Aunt Yuko will arrive here at 3:00.",
+      "“OK. I’ll be back by then.”",
+      "“OK. I’ll be home by then.”"
+    ]
+  },
+  {
+    "id": "1-9-3",
+    "chapter": 1,
+    "prompt": "「7 時まで図書館で勉強する予定なんだ。」「そうなの？」",
+    "answers": [
+      "“I’m going to study in the library until 7:00.” “Are you?”"
+    ]
+  },
+  {
+    "id": "1-10",
+    "chapter": 1,
+    "prompt": "土曜日の午後，私たちはビーチの清掃をしているだろう。",
+    "answers": [
+      "We will be cleaning up the beach on Saturday afternoon.",
+      "We will be clearing up the beach on Saturday afternoon."
+    ]
+  },
+  {
+    "id": "1-11",
+    "chapter": 1,
+    "prompt": "映画が始まろうとしていて，人々が席に着いているところだ。",
+    "answers": [
+      "The movie is about to start and people are taking their seats.",
+      "The movie is about to begin and people are taking their seats."
+    ]
+  },
+  {
+    "id": "1-12",
+    "chapter": 1,
+    "prompt": "ここ数年で私たちの生活様式はずいぶん変わった。",
+    "answers": [
+      "Our way of life has changed a lot in the last few years.",
+      "Our way of life has been changing a lot in the last few years."
+    ]
+  },
+  {
+    "id": "1-13-1",
+    "chapter": 1,
+    "prompt": "その話は前に聞いたことがある。",
+    "answers": [
+      "I have heard that story before."
+    ]
+  },
+  {
+    "id": "1-13-2",
+    "chapter": 1,
+    "prompt": "何度か東京に行ったことがある。",
+    "answers": [
+      "I have been to Tokyo several times.",
+      "I have visited Tokyo several times.",
+      "I have traveled to Tokyo several times."
+    ]
+  },
+  {
+    "id": "1-14",
+    "chapter": 1,
+    "prompt": "ケンとは小学校で一緒だった頃からの付き合いだ。",
+    "answers": [
+      "I have known Ken since we were in elementary school together."
+    ]
+  },
+  {
+    "id": "1-15",
+    "chapter": 1,
+    "prompt": "私は８年間，英語を習っている。",
+    "answers": [
+      "I have been learning English for eight years.",
+      "I have been studying English for eight years.",
+      "I have been practicing English for eight years."
+    ]
+  },
+  {
+    "id": "1-16-1",
+    "chapter": 1,
+    "prompt": "駅に着いた時には，電車はすでに出発してしまっていた。",
+    "answers": [
+      "The train had already left when I got to the station.",
+      "The train had already gone when I got to the station.",
+      "The train had already departed when I got to the station."
+    ]
+  },
+  {
+    "id": "1-16-2",
+    "chapter": 1,
+    "prompt": "昨年ニューヨークに行くまで，ミュージカルを見たことがなかった。",
+    "answers": [
+      "I had never seen a musical until I went to New York last year.",
+      "I had never watched a musical until I went to New York last year."
+    ]
+  },
+  {
+    "id": "1-17",
+    "chapter": 1,
+    "prompt": "駅に着いた時，家にスマートフォンを忘れてきたことに気がついた。",
+    "answers": [
+      "When I got to the station, I realized that I had left my smartphone at home.",
+      "When I got to the station, I noticed that I had left my smartphone at home."
+    ]
+  },
+  {
+    "id": "1-18",
+    "chapter": 1,
+    "prompt": "今朝から雨が降っていたが，今はやんでいる。",
+    "answers": [
+      "It had been raining since this morning, but now it has stopped.",
+      "It had been pouring since this morning, but now it has stopped."
+    ]
+  },
+  {
+    "id": "1-19",
+    "chapter": 1,
+    "prompt": "君が来るまでには宿題を終えているだろう。",
+    "answers": [
+      "I will have finished my homework by the time you come over.",
+      "I will have done my homework by the time you come over.",
+      "I will have completed my homework by the time you come over."
+    ]
+  },
+  {
+    "id": "1-20-1",
+    "chapter": 1,
+    "prompt": "近頃，ネットショッピングがますます人気になってきている。",
+    "answers": [
+      "Lately, online shopping has become more and more popular.",
+      "Recently, online shopping has become more and more popular."
+    ]
+  },
+  {
+    "id": "1-20-2",
+    "chapter": 1,
+    "prompt": "近頃，ネットショッピングがますます人気になってきている。",
+    "answers": [
+      "These days, online shopping is becoming more and more popular."
+    ]
+  },
+  {
+    "id": "1-20-3",
+    "chapter": 1,
+    "prompt": "これまでのところ，そのシリーズは３話見た。",
+    "answers": [
+      "I have watched three episodes of the series so far.",
+      "I have seen three episodes of the series so far."
+    ]
+  },
+  {
+    "id": "1-21",
+    "chapter": 1,
+    "prompt": "私は先月，テニスを始めたばかりだ。",
+    "answers": [
+      "I just started playing tennis last month.",
+      "I just began playing tennis last month."
+    ]
+  },
+  {
+    "id": "1-22",
+    "chapter": 1,
+    "prompt": "ホテルに着いたらメッセージを送ります。",
+    "answers": [
+      "I will text you when I get to the hotel.",
+      "I will text you when I arrive at the hotel.",
+      "I will text you after I get to the hotel.",
+      "I will text you as soon as I get to the hotel."
+    ]
+  },
+  {
+    "id": "1-23",
+    "chapter": 1,
+    "prompt": "雨がやむまでここで待つつもりです。",
+    "answers": [
+      "I’ll wait here until the rain stops.",
+      "I’ll wait here till the rain stops."
+    ]
+  },
+  {
+    "id": "1-24",
+    "chapter": 1,
+    "prompt": "両親と相談し次第，私の決断をお知らせします。",
+    "answers": [
+      "I’ll let you know my decision as soon as I have talked to my parents.",
+      "I’ll let you know my decision after I have talked to my parents.",
+      "I’ll let you know my decision when I have talked to my parents."
+    ]
+  },
+  {
+    "id": "1-25",
+    "chapter": 1,
+    "prompt": "車の代わりに公共交通機関を利用すれば，二酸化炭素の排出の削減に貢献でき る。",
+    "answers": [
+      "If we use public transportation instead of cars, we can help to reduce CO2 emissions.",
+      "By using public transportation instead of cars, we can help to reduce CO2 emissions."
+    ]
+  },
+  {
+    "id": "1-26",
+    "chapter": 1,
+    "prompt": "誰が送ったのかわからなければ，ファイルを開けるべきではない。",
+    "answers": [
+      "You should not open a file unless you know who sent it.",
+      "You should not open a file unless you are sure who sent it.",
+      "You should not open a file if you don’t know who sent it.",
+      "You should not open a file without knowing who sent it."
+    ]
+  },
+  {
+    "id": "1-27",
+    "chapter": 1,
+    "prompt": "すみませんが，いつ公演が始まるか教えていただけますか。",
+    "answers": [
+      "Excuse me, could you tell me when the performance will start?",
+      "Excuse me, could you tell me when the performance will begin?"
+    ]
+  },
+  {
+    "id": "1-28",
+    "chapter": 1,
+    "prompt": "ケンが今夜，パーティーに来るかどうかわからない。",
+    "answers": [
+      "I don’t know if Ken will come to the party tonight.",
+      "I don’t know whether Ken is coming to the party tonight."
+    ]
+  },
+  {
+    "id": "1-29-1",
+    "chapter": 1,
+    "prompt": "私が陸上部に入部してから 3 か月がたった。",
+    "answers": [
+      "Three months have passed since I joined the track and field team.",
+      "Three months have passed since I became a member of the track and field team."
+    ]
+  },
+  {
+    "id": "1-29-2",
+    "chapter": 1,
+    "prompt": "私が陸上部に入部してから 3 か月がたった。",
+    "answers": [
+      "It has been three months since I joined the track and field team."
+    ]
+  },
+  {
+    "id": "1-30",
+    "chapter": 1,
+    "prompt": "祖父が亡くなって 3 年になる。",
+    "answers": [
+      "My grandfather has been dead for three years."
+    ]
+  },
+  {
+    "id": "1-31",
+    "chapter": 1,
+    "prompt": "サラは怒るだろうと思ったけれど，理解して私の間違いを許してくれた。",
+    "answers": [
+      "I thought Sara would be angry, but she understood and forgave my mistake."
+    ]
+  },
+  {
+    "id": "2-32",
+    "chapter": 2,
+    "prompt": "英語は国際語として広く使われている。",
+    "answers": [
+      "English is widely used as an international language."
+    ]
+  },
+  {
+    "id": "2-33-1",
+    "chapter": 2,
+    "prompt": "多くの仕事が人工知能に取って代わられるだろう。",
+    "answers": [
+      "Many jobs will be replaced by AI.",
+      "Many jobs will be taken over by AI."
+    ]
+  },
+  {
+    "id": "2-33-2",
+    "chapter": 2,
+    "prompt": "個人情報が盗まれるかもしれない。",
+    "answers": [
+      "Personal information may be stolen.",
+      "Personal information might be stolen.",
+      "Personal information could be stolen."
+    ]
+  },
+  {
+    "id": "2-33-3",
+    "chapter": 2,
+    "prompt": "プラスチック製品はリサイクルされるべきだ。",
+    "answers": [
+      "Plastics should be recycled.",
+      "Plastics must be recycled."
+    ]
+  },
+  {
+    "id": "2-34",
+    "chapter": 2,
+    "prompt": "新しいバージョンがリリースされたところだ。",
+    "answers": [
+      "A new version has been released."
+    ]
+  },
+  {
+    "id": "2-35",
+    "chapter": 2,
+    "prompt": "生徒の生活習慣についての調査が行われている。",
+    "answers": [
+      "A survey of student lifestyles is being conducted."
+    ]
+  },
+  {
+    "id": "2-36",
+    "chapter": 2,
+    "prompt": "ケンはサッカーがとても上手なので，友達から尊敬されている。",
+    "answers": [
+      "Ken is looked up to by his friends because he is really good at playing soccer."
+    ]
+  },
+  {
+    "id": "2-37",
+    "chapter": 2,
+    "prompt": "校庭の草花は児童によって世話されている。",
+    "answers": [
+      "Plants and flowers in the schoolyard are taken care of by the students."
+    ]
+  },
+  {
+    "id": "2-38",
+    "chapter": 2,
+    "prompt": "今日の試合は雨のため中止になった。",
+    "answers": [
+      "Today’s game was called off because of rain."
+    ]
+  },
+  {
+    "id": "2-39-1",
+    "chapter": 2,
+    "prompt": "ハイカーたちは吹雪に見舞われ，近くの山小屋に避難しなければならなかった。",
+    "answers": [
+      "The hikers were caught in a snowstorm and had to take shelter in a nearby cabin."
+    ]
+  },
+  {
+    "id": "2-39-2",
+    "chapter": 2,
+    "prompt": "「どうして遅れたの？」「乗っていたバスが渋滞に巻き込まれたんだ。」",
+    "answers": [
+      "“How come you were late?” “My bus got caught in traffic.”",
+      "“How come you were late?” “My bus got stuck in traffic.”"
+    ]
+  },
+  {
+    "id": "2-40",
+    "chapter": 2,
+    "prompt": "その道は，秋になると落ち葉で覆われて美しく見える。",
+    "answers": [
+      "The path looks beautiful when it is covered with fallen leaves in the fall."
+    ]
+  },
+  {
+    "id": "2-41",
+    "chapter": 2,
+    "prompt": "先生がおもしろい冗談を言うと，教室は笑いに包まれた。",
+    "answers": [
+      "The classroom was filled with laughter when the teacher told a funny joke."
+    ]
+  },
+  {
+    "id": "2-42-1",
+    "chapter": 2,
+    "prompt": "ブラジルは，その豊かな生物多様性で広く知られている。",
+    "answers": [
+      "Brazil is widely known for its rich biodiversity.",
+      "Brazil is well known for its rich biodiversity."
+    ]
+  },
+  {
+    "id": "2-42-2",
+    "chapter": 2,
+    "prompt": "ケンはクラスメートに学校でいちばんおもしろい生徒として知られている。",
+    "answers": [
+      "Ken is known to his classmates as the funniest student in school."
+    ]
+  },
+  {
+    "id": "2-43",
+    "chapter": 2,
+    "prompt": "間もなく開演です。ご着席ください。",
+    "answers": [
+      "The show is about to begin. Please be seated."
+    ]
+  },
+  {
+    "id": "2-44",
+    "chapter": 2,
+    "prompt": "天候不良のため，フライトが１時間遅れている。",
+    "answers": [
+      "The flight has been delayed for an hour due to bad weather."
+    ]
+  },
+  {
+    "id": "2-45",
+    "chapter": 2,
+    "prompt": "私は小さな町で生まれ育ったので，そこにいる人をみんな知っていた。",
+    "answers": [
+      "I was born and raised in a small town, so I knew everyone there."
+    ]
+  },
+  {
+    "id": "2-46",
+    "chapter": 2,
+    "prompt": "サッカー選手が試合中に，けがをした。",
+    "answers": [
+      "A soccer player was injured during the game.",
+      "A soccer player got injured during the game."
+    ]
+  },
+  {
+    "id": "2-47",
+    "chapter": 2,
+    "prompt": "ポール・ウォーカーは 2013 年に車の事故で亡くなった。",
+    "answers": [
+      "Paul Walker was killed in a car accident in 2013."
+    ]
+  },
+  {
+    "id": "3-48",
+    "chapter": 3,
+    "prompt": "学校は，男女平等について生徒に教えなければならない。",
+    "answers": [
+      "Schools must teach students about gender equality."
+    ]
+  },
+  {
+    "id": "3-49",
+    "chapter": 3,
+    "prompt": "ごみのポイ捨てをしてはいけないことは誰もがわかっている。",
+    "answers": [
+      "Everyone knows that they must not litter.",
+      "Everyone knows that they should not litter."
+    ]
+  },
+  {
+    "id": "3-50-1",
+    "chapter": 3,
+    "prompt": "地球温暖化を止めなければならない。",
+    "answers": [
+      "We have to stop global warming.",
+      "We need to stop global warming."
+    ]
+  },
+  {
+    "id": "3-50-2",
+    "chapter": 3,
+    "prompt": "その女性は重いスーツケースを階段の上まで運ばなければならなかった。",
+    "answers": [
+      "The woman had to carry a heavy suitcase up the stairs.",
+      "The woman needed to carry a heavy suitcase up the stairs."
+    ]
+  },
+  {
+    "id": "3-51",
+    "chapter": 3,
+    "prompt": "自分に自信を持つために高価な服を買う必要はない。",
+    "answers": [
+      "We don’t have to buy expensive clothes to feel confident about ourselves."
+    ]
+  },
+  {
+    "id": "3-52",
+    "chapter": 3,
+    "prompt": "サラはあと少し勉強しさえすれば，試験に合格するだろう。",
+    "answers": [
+      "Sara only has to study a little more, and she’ll pass the test."
+    ]
+  },
+  {
+    "id": "3-53",
+    "chapter": 3,
+    "prompt": "環境のためにエネルギーを節約すべきだ。",
+    "answers": [
+      "We should save energy for the sake of the environment.",
+      "We ought to save energy for the sake of the environment.",
+      "We must save energy for the sake of the environment.",
+      "We need to save energy for the sake of the environment."
+    ]
+  },
+  {
+    "id": "3-54",
+    "chapter": 3,
+    "prompt": "プラスチック製のストローは海洋生物に害を与えかねないので使うべきではな い。",
+    "answers": [
+      "We should not use plastic straws because they can harm marine life.",
+      "We ought not to use plastic straws because they can harm marine life.",
+      "We must not use plastic straws because they can harm marine life."
+    ]
+  },
+  {
+    "id": "3-55-1",
+    "chapter": 3,
+    "prompt": "その男性はダイエット中なのでどうしてもそのケーキを食べようとしない。",
+    "answers": [
+      "The man won’t eat that cake because he is on a diet.",
+      "The man will not eat that cake because he is on a diet.",
+      "The man refuses to eat that cake because he is on a diet."
+    ]
+  },
+  {
+    "id": "3-55-2",
+    "chapter": 3,
+    "prompt": "その女性は部屋に入ろうとしたが，ドアがどうしても開かなかった。",
+    "answers": [
+      "The woman tried to enter the room, but the door wouldn’t open.",
+      "The woman tried to enter the room, but the door would not open.",
+      "The woman tried to enter the room, but the door refused to open."
+    ]
+  },
+  {
+    "id": "3-56-1",
+    "chapter": 3,
+    "prompt": "遅れるかもしれないので，先に始めておいてください。",
+    "answers": [
+      "I may be late, so please start without me.",
+      "I might be late, so please start without me."
+    ]
+  },
+  {
+    "id": "3-56-2",
+    "chapter": 3,
+    "prompt": "彼のご冥福をお祈りします（彼が安らかに眠れますように）。",
+    "answers": [
+      "May he rest in peace."
+    ]
+  },
+  {
+    "id": "3-57",
+    "chapter": 3,
+    "prompt": "彼女は今，学校を出たところだから，7 時までには帰宅しているはずだ。",
+    "answers": [
+      "She has just left school, so she should be home by seven."
+    ]
+  },
+  {
+    "id": "3-58",
+    "chapter": 3,
+    "prompt": "その女性はカフェで友達を待っているに違いない。",
+    "answers": [
+      "The woman must be waiting for her friends at the café."
+    ]
+  },
+  {
+    "id": "3-59",
+    "chapter": 3,
+    "prompt": "牛肉を食べる量を減らすと温室効果ガスの排出量を減らせるというのは本当だ ろうか。",
+    "answers": [
+      "Can it be true that eating less beef can reduce greenhouse gas emissions?"
+    ]
+  },
+  {
+    "id": "3-60",
+    "chapter": 3,
+    "prompt": "その話が本当のはずがない。私は信じない。",
+    "answers": [
+      "The story can’t be true. I don’t believe it.",
+      "The story cannot be true. I don’t believe it."
+    ]
+  },
+  {
+    "id": "3-61",
+    "chapter": 3,
+    "prompt": "客がショッピングモールの駐車場代を支払う必要はない。",
+    "answers": [
+      "Customers need not pay for the parking at the mall."
+    ]
+  },
+  {
+    "id": "3-62",
+    "chapter": 3,
+    "prompt": "よくもまあ私の許可なく彼女はあの写真を投稿できるね。",
+    "answers": [
+      "How dare she post that photo without my permission?"
+    ]
+  },
+  {
+    "id": "3-63",
+    "chapter": 3,
+    "prompt": "クラスの前で発表する前に緊張するのは当然だ。",
+    "answers": [
+      "It is natural that we should feel [get] nervous before giving a presentation in front of the class.",
+      "It is natural that we would feel [get] nervous before giving a presentation in front of the class.",
+      "It is normal that we should feel [get] nervous before giving a presentation in front of the class.",
+      "It is normal that we would feel [get] nervous before giving a presentation in front of the class."
+    ]
+  },
+  {
+    "id": "3-64",
+    "chapter": 3,
+    "prompt": "アナン先生は私がオンラインの英語レッスンを受けたらと提案している。",
+    "answers": [
+      "Ms. Annan suggests that I should take online English lessons.",
+      "Ms. Annan proposes that I should take online English lessons.",
+      "Ms. Annan recommends that I should take online English lessons.",
+      "Ms. Annan advises that I should take online English lessons.",
+      "Ms. Annan advises me to take online English lessons."
+    ]
+  },
+  {
+    "id": "3-65",
+    "chapter": 3,
+    "prompt": "以前は家族と映画を見に行ったものです。",
+    "answers": [
+      "I used to go to the movies with my family."
+    ]
+  },
+  {
+    "id": "3-66",
+    "chapter": 3,
+    "prompt": "週末になると，友達とよく公園で遊んでいた。",
+    "answers": [
+      "My friends and I would often hang out at the park on weekends."
+    ]
+  },
+  {
+    "id": "3-67-1",
+    "chapter": 3,
+    "prompt": "後で雨が降るかもしれないから，傘を持って行ったほうがいい。",
+    "answers": [
+      "You had better take your umbrella because it might rain later."
+    ]
+  },
+  {
+    "id": "3-67-2",
+    "chapter": 3,
+    "prompt": "今夜は夜更かししないほうがいい。",
+    "answers": [
+      "You had better not stay up late tonight."
+    ]
+  },
+  {
+    "id": "3-68-1",
+    "chapter": 3,
+    "prompt": "「勉強中はむしろ音楽を聴きたい。そのほうが集中できる。」「本当に？」",
+    "answers": [
+      "“I would rather listen to music while studying. It helps me concentrate.”",
+      "“Are you sure?”"
+    ]
+  },
+  {
+    "id": "3-68-2",
+    "chapter": 3,
+    "prompt": "個人的なことなので，その質問には答えたくありません。",
+    "answers": [
+      "I would rather not answer that question because it’s personal."
+    ]
+  },
+  {
+    "id": "3-69",
+    "chapter": 3,
+    "prompt": "彼女はカラオケに行くよりも，テスト勉強をしたいと言っていた。",
+    "answers": [
+      "She said she would rather study for the test than go to karaoke.",
+      "She said she would rather prepare for the test than go to karaoke."
+    ]
+  },
+  {
+    "id": "3-70",
+    "chapter": 3,
+    "prompt": "彼女に何かいいことがあったに違いない。",
+    "answers": [
+      "Something good must have happened to her."
+    ]
+  },
+  {
+    "id": "3-71",
+    "chapter": 3,
+    "prompt": "ケンはバスに乗り遅れたのかもしれない。",
+    "answers": [
+      "Ken may have missed the bus.",
+      "Ken might have missed the bus."
+    ]
+  },
+  {
+    "id": "3-72",
+    "chapter": 3,
+    "prompt": "授業の後，傘を手に取った覚えがあるので，学校に置き忘れたはずはない。",
+    "answers": [
+      "I can’t have left my umbrella at school because I remember taking it with me after class.",
+      "I couldn’t have left my umbrella at school because I remember taking it with me after class."
+    ]
+  },
+  {
+    "id": "3-73-1",
+    "chapter": 3,
+    "prompt": "前回の授業の復習をしておくべきだった。",
+    "answers": [
+      "I should have reviewed the previous lesson."
+    ]
+  },
+  {
+    "id": "3-73-2",
+    "chapter": 3,
+    "prompt": "夜遅くまで YouTube の動画を見るべきではなかった。",
+    "answers": [
+      "I should not have stayed up late watching YouTube videos."
+    ]
+  },
+  {
+    "id": "3-74",
+    "chapter": 3,
+    "prompt": "テストは思っていたより簡単だったので，心配する必要はなかった。",
+    "answers": [
+      "I need not have worried about the test because it was easier than I had expected."
+    ]
+  },
+  {
+    "id": "3-75-1",
+    "chapter": 3,
+    "prompt": "私はどうしても過去のことを考えてしまう。",
+    "answers": [
+      "I can’t help thinking about the past.",
+      "I can’t help thinking of the past."
+    ]
+  },
+  {
+    "id": "3-75-2",
+    "chapter": 3,
+    "prompt": "来週の修学旅行が楽しみで仕方ない。",
+    "answers": [
+      "I can’t help but feel excited about the school trip next week.",
+      "I cannot help but feel excited about the school trip next week."
+    ]
+  },
+  {
+    "id": "3-76",
+    "chapter": 3,
+    "prompt": "車を運転するときは，いくら注意してもし過ぎることはない。",
+    "answers": [
+      "You cannot be too careful when driving.",
+      "You cannot be too cautious when driving."
+    ]
+  },
+  {
+    "id": "3-77",
+    "chapter": 3,
+    "prompt": "たくさん練習してきたので，おそらくディベート大会で勝てるだろう。",
+    "answers": [
+      "We have practiced a lot, so we may well win the debate competition.",
+      "We have practiced a lot, so we might well win the debate competition."
+    ]
+  },
+  {
+    "id": "3-78",
+    "chapter": 3,
+    "prompt": "外は雨が降っているので，屋内で過ごすのがいいかもしれない。",
+    "answers": [
+      "It’s raining outside, so we may as well stay indoors.",
+      "It’s raining outside, so we might as well stay indoors."
+    ]
+  },
+  {
+    "id": "4-79-1",
+    "chapter": 4,
+    "prompt": "もしタイムマシンを持っていれば，私は過去へ行くだろう。",
+    "answers": [
+      "If I had a time machine, I would go back in time.",
+      "If I had a time machine, I could go back in time."
+    ]
+  },
+  {
+    "id": "4-79-2",
+    "chapter": 4,
+    "prompt": "もしあなたが日本の首相ならば，何をしますか。",
+    "answers": [
+      "If you were the Prime Minister of Japan, what would you do?",
+      "If you became the Prime Minister of Japan, what would you do?"
+    ]
+  },
+  {
+    "id": "4-80",
+    "chapter": 4,
+    "prompt": "もし時間通りに到着していたら，私たちはバスに間に合っただろうに。",
+    "answers": [
+      "If we had arrived on time, we could have caught the bus.",
+      "If we had arrived on time, we would have caught the bus."
+    ]
+  },
+  {
+    "id": "4-81",
+    "chapter": 4,
+    "prompt": "もし電車に乗り遅れていなかったら，今頃パーティーに参加しているのに。",
+    "answers": [
+      "If I hadn’t missed the train, I would be at the party now.",
+      "If I hadn’t missed the train, I could be at the party now."
+    ]
+  },
+  {
+    "id": "4-82",
+    "chapter": 4,
+    "prompt": "もしその宝くじに当たったら何を買いますか。",
+    "answers": [
+      "What would you buy if you were to win the lottery?",
+      "What would you buy if you happened to win the lottery?"
+    ]
+  },
+  {
+    "id": "4-83",
+    "chapter": 4,
+    "prompt": "もし気が変われば，私に知らせてください。",
+    "answers": [
+      "If you should change your mind, please let me know."
+    ]
+  },
+  {
+    "id": "4-84-1",
+    "chapter": 4,
+    "prompt": "絵がもっと上手ならよいのですが。",
+    "answers": [
+      "I wish I were better at drawing.",
+      "I wish I was better at drawing."
+    ]
+  },
+  {
+    "id": "4-84-2",
+    "chapter": 4,
+    "prompt": "中間テストに向けてもっと勉強しておけばよかった。",
+    "answers": [
+      "I wish I had studied harder for the midterm test."
+    ]
+  },
+  {
+    "id": "4-85-1",
+    "chapter": 4,
+    "prompt": "いつかイギリスを訪れることができればと思います。",
+    "answers": [
+      "I wish I could visit the UK someday."
+    ]
+  },
+  {
+    "id": "4-85-2",
+    "chapter": 4,
+    "prompt": "友達とコンサートに行くのを両親が許してくれればいいのに。",
+    "answers": [
+      "I wish my parents would let me go to the concert with my friends."
+    ]
+  },
+  {
+    "id": "4-86-1",
+    "chapter": 4,
+    "prompt": "もっとダンスの練習をする時間があればなあ！",
+    "answers": [
+      "If only I had more time to practice dancing!"
+    ]
+  },
+  {
+    "id": "4-86-2",
+    "chapter": 4,
+    "prompt": "もっと早く家を出ていれば！",
+    "answers": [
+      "If only I had left home earlier!"
+    ]
+  },
+  {
+    "id": "4-87",
+    "chapter": 4,
+    "prompt": "サプライズパーティーのことは誰にも言わないでほしい。",
+    "answers": [
+      "I’d rather you didn’t tell anyone about the surprise party."
+    ]
+  },
+  {
+    "id": "4-88-1",
+    "chapter": 4,
+    "prompt": "まるで図書館にいるかのようにカフェで勉強する人がいる。",
+    "answers": [
+      "Some people study in a café as if they were in a library.",
+      "Some people study in a café as though they were in a library."
+    ]
+  },
+  {
+    "id": "4-88-2",
+    "chapter": 4,
+    "prompt": "彼はまるで何事もなかったかのように振る舞った。",
+    "answers": [
+      "He behaved as if nothing had happened.",
+      "He behaved as though nothing had happened."
+    ]
+  },
+  {
+    "id": "4-89",
+    "chapter": 4,
+    "prompt": "私の犬は，私が出かけようとしているのを知っているかのようにドアのそばで 待つ。",
+    "answers": [
+      "My dog waits by the door as if he knows I’m about to leave.",
+      "My dog waits by the door as though he knows I’m about to leave."
+    ]
+  },
+  {
+    "id": "4-90-1",
+    "chapter": 4,
+    "prompt": "私たちは自分たちの将来の職業について考え始めてもいい頃だ。",
+    "answers": [
+      "It’s time we started to think about our future careers.",
+      "It’s time we began to think about our future careers."
+    ]
+  },
+  {
+    "id": "4-90-2",
+    "chapter": 4,
+    "prompt": "母さんが怒り出す前に，そろそろ部屋を掃除しなさい。",
+    "answers": [
+      "It’s about time you cleaned up your room before Mom gets angry.",
+      "It’s about time you cleared up your room before Mom gets angry."
+    ]
+  },
+  {
+    "id": "4-90-3",
+    "chapter": 4,
+    "prompt": "世界のリーダーたちが気候変動に対してとっくに行動を起こしてもよい時だ。",
+    "answers": [
+      "It’s high time world leaders took action against climate change."
+    ]
+  },
+  {
+    "id": "4-91",
+    "chapter": 4,
+    "prompt": "もしインターネットがなければ，大量の情報を入手するのは難しいだろう。",
+    "answers": [
+      "If it were not for the internet [the Internet], it would be difficult to access a great deal of information.",
+      "If there were no internet [the Internet], it would be difficult to access a great deal of information.",
+      "If we didn’t have the internet [the Internet], it would be difficult to access a great deal of information."
+    ]
+  },
+  {
+    "id": "4-92",
+    "chapter": 4,
+    "prompt": "もし徳川家康がいなかったら，今，大阪が日本の首都になっているかもしれない。",
+    "answers": [
+      "If it had not been for Tokugawa Ieyasu, Osaka might be the capital of Japan now.",
+      "If it had not been for Tokugawa Ieyasu, Osaka could be the capital of Japan now."
+    ]
+  },
+  {
+    "id": "4-93",
+    "chapter": 4,
+    "prompt": "あの経験がなかったら，私の人生は違っていたと思います。",
+    "answers": [
+      "Without that experience, my life would have been different.",
+      "Without that experience, my life could have been different."
+    ]
+  },
+  {
+    "id": "4-94",
+    "chapter": 4,
+    "prompt": "もっと勇気があったなら，彼女をダンスに誘えたかもしれない。",
+    "answers": [
+      "With more courage, I could have asked her to dance.",
+      "With more courage, I might have asked her to dance."
+    ]
+  },
+  {
+    "id": "4-95-1",
+    "chapter": 4,
+    "prompt": "もっと背が高ければ，いちばん上の棚に手が届くのですが。",
+    "answers": [
+      "Were I taller, I could reach the top shelf."
+    ]
+  },
+  {
+    "id": "4-95-2",
+    "chapter": 4,
+    "prompt": "君の誕生日だと知っていたら，私たちは君にケーキを焼いてあげたのに。",
+    "answers": [
+      "Had we known it was your birthday, we would have baked you a cake."
+    ]
+  },
+  {
+    "id": "4-95-3",
+    "chapter": 4,
+    "prompt": "明日，万一雨が降ったら，屋外の予定を中止しなければならない。",
+    "answers": [
+      "Should it rain tomorrow, we’ll have to cancel our outdoor plans."
+    ]
+  },
+  {
+    "id": "4-96",
+    "chapter": 4,
+    "prompt": "私たちはバスに間に合うように早く出発した。そうでなかったならバスに乗り 遅れていただろう。",
+    "answers": [
+      "We left early to catch the bus. Otherwise we would have missed it."
+    ]
+  },
+  {
+    "id": "4-97",
+    "chapter": 4,
+    "prompt": "もしあなたの立場だったなら，友達に遅刻したことを謝ったでしょう。",
+    "answers": [
+      "In your place, I would have apologized to my friend for being late.",
+      "In your position, I would have apologized to my friend for being late."
+    ]
+  },
+  {
+    "id": "4-98",
+    "chapter": 4,
+    "prompt": "分別のある人なら公共の場でポイ捨てはしない。",
+    "answers": [
+      "A sensible person would not litter in public."
+    ]
+  },
+  {
+    "id": "4-99",
+    "chapter": 4,
+    "prompt": "彼女が話すのを聞くと，彼女が何年もフランスに住んでいたと思うだろう。",
+    "answers": [
+      "To hear her speak, you would think she lived in France for years.",
+      "To hear her talk, you would think she lived in France for years."
+    ]
+  },
+  {
+    "id": "10-275",
+    "chapter": 10,
+    "prompt": "定期的に運動することはバランスのとれた食事をとることと同じくらい重要だ。",
+    "answers": [
+      "Getting regular exercise is as important as eating a balanced diet.",
+      "Getting regular exercise is as essential as eating a balanced diet.",
+      "Getting regular exercise is as vital as eating a balanced diet.",
+      "Getting regular exercise is as crucial as eating a balanced diet."
+    ]
+  },
+  {
+    "id": "10-276-1",
+    "chapter": 10,
+    "prompt": "君の部屋は私の部屋の 2 倍広い。",
+    "answers": [
+      "Your room is twice as large as mine.",
+      "Your room is twice as big as mine."
+    ]
+  },
+  {
+    "id": "10-276-2",
+    "chapter": 10,
+    "prompt": "中国の人口は日本の人口の約 11 倍だ。",
+    "answers": [
+      "The population of China is about eleven times as large as that of Japan.",
+      "The population of China is about eleven times as big as that of Japan."
+    ]
+  },
+  {
+    "id": "10-277",
+    "chapter": 10,
+    "prompt": "バスケットの中には，オレンジと同じくらいリンゴがある。",
+    "answers": [
+      "There are as many apples as oranges in the basket."
+    ]
+  },
+  {
+    "id": "10-278",
+    "chapter": 10,
+    "prompt": "私は英語と同じくらい数学の勉強に時間を費やしている。",
+    "answers": [
+      "I spend as much time studying math as I do English.",
+      "I spend as many hours studying math as I do English."
+    ]
+  },
+  {
+    "id": "10-279",
+    "chapter": 10,
+    "prompt": "講堂のいすの数は教室の 5 倍だ。",
+    "answers": [
+      "There are five times as many chairs in the auditorium as in the classroom.",
+      "There are five times as many seats in the auditorium as in the classroom."
+    ]
+  },
+  {
+    "id": "10-280",
+    "chapter": 10,
+    "prompt": "君の部屋は私の部屋の 2 倍の大きさだ。",
+    "answers": [
+      "Your room is twice the size of mine."
+    ]
+  },
+  {
+    "id": "10-281-1",
+    "chapter": 10,
+    "prompt": "できるだけ早くご連絡いたします。",
+    "answers": [
+      "We’ll contact you as soon as possible."
+    ]
+  },
+  {
+    "id": "10-281-2",
+    "chapter": 10,
+    "prompt": "できるだけ早くご連絡いたします。",
+    "answers": [
+      "We’ll contact you as soon as we can."
+    ]
+  },
+  {
+    "id": "10-282-1",
+    "chapter": 10,
+    "prompt": "私はできるだけ多くの本を読むようにしている。",
+    "answers": [
+      "I try to read as many books as possible."
+    ]
+  },
+  {
+    "id": "10-282-2",
+    "chapter": 10,
+    "prompt": "私はできるだけ多くの本を読むようにしている。",
+    "answers": [
+      "I try to read as many books as I can."
+    ]
+  },
+  {
+    "id": "10-283",
+    "chapter": 10,
+    "prompt": "ストリーミングサービスが台頭してきたとはいえ， 映画を見に行くことは相変わらず人気だ。",
+    "answers": [
+      "Despite the rise of streaming services, going to the movies remains as popular as ever."
+    ]
+  },
+  {
+    "id": "10-284",
+    "chapter": 10,
+    "prompt": "先週はとても体調が悪くて，死んだも同然の状態だった。",
+    "answers": [
+      "I was so sick last week that I felt as good as dead."
+    ]
+  },
+  {
+    "id": "10-285",
+    "chapter": 10,
+    "prompt": "リサイクルは，ごみを減らすだけでなく，環境を守るためにも重要だ。",
+    "answers": [
+      "Recycling is important for protecting the environment as well as reducing waste.",
+      "Recycling is important for protecting the environment in addition to reducing waste."
+    ]
+  },
+  {
+    "id": "10-286",
+    "chapter": 10,
+    "prompt": "科学者たちは早くも 1950 年代には人工知能について考え始めていた。",
+    "answers": [
+      "Scientists began to think about artificial intelligence as early as the 1950s."
+    ]
+  },
+  {
+    "id": "10-287-1",
+    "chapter": 10,
+    "prompt": "田舎は都会よりも空気がきれいだ。",
+    "answers": [
+      "The air in the countryside is cleaner than that in the city.",
+      "The air in the countryside is cleaner than in the city.",
+      "The air in the countryside is fresher than that in the city.",
+      "The air in the countryside is fresher than in the city.",
+      "The air in the countryside is purer than that in the city.",
+      "The air in the countryside is purer than in the city."
+    ]
+  },
+  {
+    "id": "10-287-2",
+    "chapter": 10,
+    "prompt": "現代の生活は過去における生活よりストレスが多い。",
+    "answers": [
+      "Life is more stressful today than it was in the past.",
+      "Life is more stressful today than in the past."
+    ]
+  },
+  {
+    "id": "10-288",
+    "chapter": 10,
+    "prompt": "中古車は新車よりもずっと安い。",
+    "answers": [
+      "Used cars are much cheaper than new ones.",
+      "Used cars are far cheaper than new ones.",
+      "Used cars are considerably cheaper than new ones."
+    ]
+  },
+  {
+    "id": "10-289",
+    "chapter": 10,
+    "prompt": "姉は私より 3 歳年上だ。",
+    "answers": [
+      "My sister is three years older than me."
+    ]
+  },
+  {
+    "id": "10-290-1",
+    "chapter": 10,
+    "prompt": "この映画は前作より 2 倍長い。",
+    "answers": [
+      "This movie is two times longer than the previous one."
+    ]
+  },
+  {
+    "id": "10-290-2",
+    "chapter": 10,
+    "prompt": "横浜市の人口はさいたま市の人口の約 3 倍だ。",
+    "answers": [
+      "The population of Yokohama City is about three times larger than that of Saitama City.",
+      "The population of Yokohama City is about three times bigger than that of Saitama City."
+    ]
+  },
+  {
+    "id": "10-291",
+    "chapter": 10,
+    "prompt": "北極の氷は科学者たちの予想を上回る速さで溶けている。",
+    "answers": [
+      "The Arctic ice is melting faster than scientists expected."
+    ]
+  },
+  {
+    "id": "10-292-1",
+    "chapter": 10,
+    "prompt": "私は 10 分も走れない。ましてマラソンを完走するのは無理だ。",
+    "answers": [
+      "I can’t run for ten minutes, much less complete a marathon.",
+      "I cannot run for ten minutes, much less complete a marathon."
+    ]
+  },
+  {
+    "id": "10-292-2",
+    "chapter": 10,
+    "prompt": "私は泳げないし，まして海でサーフィンはできない。",
+    "answers": [
+      "I can’t swim, let alone surf in the ocean.",
+      "I cannot swim, let alone surf in the ocean."
+    ]
+  },
+  {
+    "id": "10-293",
+    "chapter": 10,
+    "prompt": "大事なテストの前に朝食を抜くほど愚かではない。",
+    "answers": [
+      "I know better than to skip breakfast before a big test."
+    ]
+  },
+  {
+    "id": "10-294",
+    "chapter": 10,
+    "prompt": "そこに着くまでだいたい 20 分かかるだろう。",
+    "answers": [
+      "It will take twenty minutes, more or less, to get there."
+    ]
+  },
+  {
+    "id": "10-295",
+    "chapter": 10,
+    "prompt": "鍵はそのうち見つかるから，心配しないで。",
+    "answers": [
+      "You’ll find the keys sooner or later, so don’t worry."
+    ]
+  },
+  {
+    "id": "10-296-1",
+    "chapter": 10,
+    "prompt": "ますます多くの生徒がコンピュータープログラミングを習っている。",
+    "answers": [
+      "More and more students are learning computer programming."
+    ]
+  },
+  {
+    "id": "10-296-2",
+    "chapter": 10,
+    "prompt": "日本ではますます少子化が進んでいる。",
+    "answers": [
+      "Japanese people are having fewer and fewer children."
+    ]
+  },
+  {
+    "id": "10-296-3",
+    "chapter": 10,
+    "prompt": "気候変動の影響を無視することはますます難しくなっている。",
+    "answers": [
+      "It is becoming more and more difficult to ignore the effects of climate change."
+    ]
+  },
+  {
+    "id": "10-297-1",
+    "chapter": 10,
+    "prompt": "年を取れば取るほど，ますます他の言語の習得が難しくなる。",
+    "answers": [
+      "The older you get, the more difficult it becomes to learn another language."
+    ]
+  },
+  {
+    "id": "10-297-2",
+    "chapter": 10,
+    "prompt": "読む時間が増えれば増えるほど，英語は上達する。",
+    "answers": [
+      "The more time you spend reading, the better your English will become."
+    ]
+  },
+  {
+    "id": "10-298",
+    "chapter": 10,
+    "prompt": "2 つのバッグのうち，安いほうをお願いします。",
+    "answers": [
+      "I’ll take the cheaper of the two bags, please."
+    ]
+  },
+  {
+    "id": "10-299-1",
+    "chapter": 10,
+    "prompt": "その場にいる全員が知り合いだったので， よりいっそうパーティーを楽しめた。",
+    "answers": [
+      "I enjoyed the party all the more for knowing everyone there."
+    ]
+  },
+  {
+    "id": "10-299-2",
+    "chapter": 10,
+    "prompt": "私たちのプロジェクトはチームとして協力し合ったからこそ， より良いものになった。",
+    "answers": [
+      "Our project is all the better because we worked together as a team."
+    ]
+  },
+  {
+    "id": "10-300",
+    "chapter": 10,
+    "prompt": "彼女は勝利しても少しもうれしくなかった。",
+    "answers": [
+      "She was none the happier for her victory."
+    ]
+  },
+  {
+    "id": "10-301-1",
+    "chapter": 10,
+    "prompt": "中古品は新品ほど高くない。",
+    "answers": [
+      "Used products are not as expensive as new ones."
+    ]
+  },
+  {
+    "id": "10-301-2",
+    "chapter": 10,
+    "prompt": "中古品は新品ほど高くない。",
+    "answers": [
+      "Used products are less expensive than new ones."
+    ]
+  },
+  {
+    "id": "10-302-1",
+    "chapter": 10,
+    "prompt": "彼は教師というよりはむしろテレビタレントだ。",
+    "answers": [
+      "He is not so much a teacher as a TV personality."
+    ]
+  },
+  {
+    "id": "10-302-2",
+    "chapter": 10,
+    "prompt": "彼は教師というよりはむしろテレビタレントだ。",
+    "answers": [
+      "He is a TV personality rather than a teacher."
+    ]
+  },
+  {
+    "id": "10-303",
+    "chapter": 10,
+    "prompt": "このスーツケースは学校のリュックほどの大きさしかない。",
+    "answers": [
+      "This suitcase is no bigger than a school backpack."
+    ]
+  },
+  {
+    "id": "10-304",
+    "chapter": 10,
+    "prompt": "私が宇宙飛行士ではないのと同様，ケンは医者ではない。",
+    "answers": [
+      "Ken is no more a doctor than I am an astronaut."
+    ]
+  },
+  {
+    "id": "10-305",
+    "chapter": 10,
+    "prompt": "姉と同様，彼女にもピアノを弾く才能がある。",
+    "answers": [
+      "She is no less talented at playing the piano than her sister."
+    ]
+  },
+  {
+    "id": "10-306",
+    "chapter": 10,
+    "prompt": "私は田舎よりも都会に住みたい。",
+    "answers": [
+      "I prefer living in the city to living in the country."
+    ]
+  },
+  {
+    "id": "10-307",
+    "chapter": 10,
+    "prompt": "若いけれど，彼は多くの社員より先輩だ。",
+    "answers": [
+      "Although he is young, he is senior to many employees."
+    ]
+  },
+  {
+    "id": "10-308-1",
+    "chapter": 10,
+    "prompt": "母はペットとして猫よりも犬のほうが優れていると考えている。",
+    "answers": [
+      "My mother thinks that dogs are superior to cats as pets.",
+      "My mother thinks that dogs are better than cats as pets."
+    ]
+  },
+  {
+    "id": "10-308-2",
+    "chapter": 10,
+    "prompt": "サラの意見では，電子書籍は従来の紙の本より劣っている。",
+    "answers": [
+      "In Sara’s opinion, ebooks are inferior to traditional paper books.",
+      "In Sara’s opinion, ebooks are worse than traditional paper books."
+    ]
+  },
+  {
+    "id": "10-309-1",
+    "chapter": 10,
+    "prompt": "50 人以上のボランティアが必要だ。",
+    "answers": [
+      "More than 50 volunteers are needed."
+    ]
+  },
+  {
+    "id": "10-309-2",
+    "chapter": 10,
+    "prompt": "1,000 円未満しか持っていないので，その本は買えない。",
+    "answers": [
+      "I have less than 1,000 yen, so I can’t buy that book."
+    ]
+  },
+  {
+    "id": "10-310-1",
+    "chapter": 10,
+    "prompt": "図書館では最大 10 冊まで借りることができる。",
+    "answers": [
+      "You can borrow at most ten books from the library.",
+      "You can borrow up to ten books from the library."
+    ]
+  },
+  {
+    "id": "10-310-2",
+    "chapter": 10,
+    "prompt": "図書館では最大 10 冊まで借りることができる。",
+    "answers": [
+      "You can borrow not more than ten books from the library."
+    ]
+  },
+  {
+    "id": "10-311-1",
+    "chapter": 10,
+    "prompt": "昨日のミーティングには少なくとも 15 人が来ていた。",
+    "answers": [
+      "At least 15 people came to yesterday’s meeting."
+    ]
+  },
+  {
+    "id": "10-311-2",
+    "chapter": 10,
+    "prompt": "昨日のミーティングには少なくとも 15 人が来ていた。",
+    "answers": [
+      "Not less than 15 people came to yesterday’s meeting."
+    ]
+  },
+  {
+    "id": "10-312-1",
+    "chapter": 10,
+    "prompt": "昨年は 100 万人もの人がその市を訪れた。",
+    "answers": [
+      "As many as one million people visited the city last year.",
+      "No less than one million people visited the city last year."
+    ]
+  },
+  {
+    "id": "10-312-2",
+    "chapter": 10,
+    "prompt": "昨年は 100 万人もの人がその市を訪れた。",
+    "answers": [
+      "No fewer than one million people visited the city last year.",
+      "No less than one million people visited the city last year."
+    ]
+  },
+  {
+    "id": "10-313-1",
+    "chapter": 10,
+    "prompt": "昼食にたった 500 円しか使わなかった。",
+    "answers": [
+      "I spent as little as 500 yen on lunch."
+    ]
+  },
+  {
+    "id": "10-313-2",
+    "chapter": 10,
+    "prompt": "昼食にたった 500 円しか使わなかった。",
+    "answers": [
+      "I spent no more than 500 yen on lunch."
+    ]
+  },
+  {
+    "id": "10-314-1",
+    "chapter": 10,
+    "prompt": "法隆寺は世界で最も古い木造建築だ。",
+    "answers": [
+      "Horyu-ji Temple is the oldest wooden building in the world."
+    ]
+  },
+  {
+    "id": "10-314-2",
+    "chapter": 10,
+    "prompt": "ナナはグループのメンバーの中でいちばん歌がうまい。",
+    "answers": [
+      "Nana is the best singer of all the group members.",
+      "Nana is the best singer among all the group members."
+    ]
+  },
+  {
+    "id": "10-315",
+    "chapter": 10,
+    "prompt": "神奈川は日本で２番目に人口が多い。",
+    "answers": [
+      "Kanagawa has the second largest population in Japan."
+    ]
+  },
+  {
+    "id": "10-316",
+    "chapter": 10,
+    "prompt": "図書館は静かに勉強するにはまさに最適な場所だ。",
+    "answers": [
+      "The library is the very best place to study quietly."
+    ]
+  },
+  {
+    "id": "10-317",
+    "chapter": 10,
+    "prompt": "京都は日本文化を体験するには圧倒的にエキサイティングな場所だ。",
+    "answers": [
+      "Kyoto is by far the most exciting place to experience Japanese culture."
+    ]
+  },
+  {
+    "id": "10-318",
+    "chapter": 10,
+    "prompt": "旅は私の人生における最も大きな喜びの１つだ。",
+    "answers": [
+      "Traveling is one of the greatest pleasures in my life."
+    ]
+  },
+  {
+    "id": "10-319",
+    "chapter": 10,
+    "prompt": "それは私が今まで見た中で最も笑える映画だ。",
+    "answers": [
+      "It is the funniest movie I have ever seen."
+    ]
+  },
+  {
+    "id": "10-320",
+    "chapter": 10,
+    "prompt": "自分の能力を最大限に発揮したい。",
+    "answers": [
+      "I want to make the most of my abilities."
+    ]
+  },
+  {
+    "id": "10-321",
+    "chapter": 10,
+    "prompt": "私の知る限り，彼女はまだカナダに留学中だ。",
+    "answers": [
+      "To the best of my knowledge, she’s still studying in Canada.",
+      "To my knowledge, she’s still studying in Canada."
+    ]
+  },
+  {
+    "id": "10-322",
+    "chapter": 10,
+    "prompt": "喫煙は最もよい場合でも健康に悪く，最悪の場合は死に至る。",
+    "answers": [
+      "Smoking is unhealthy at best and fatal at worst."
+    ]
+  },
+  {
+    "id": "10-323-1",
+    "chapter": 10,
+    "prompt": "命ほど大切なものはない。",
+    "answers": [
+      "Nothing is as precious as life.",
+      "Nothing is as important as life.",
+      "Nothing is as valuable as life."
+    ]
+  },
+  {
+    "id": "10-323-2",
+    "chapter": 10,
+    "prompt": "命より大切なものはない。",
+    "answers": [
+      "Nothing is more precious than life.",
+      "Nothing is more important than life.",
+      "Nothing is more valuable than life."
+    ]
+  },
+  {
+    "id": "10-324-1",
+    "chapter": 10,
+    "prompt": "日本には富士山ほど高い山はない。",
+    "answers": [
+      "No other mountain in Japan is as high as Mt. Fuji.",
+      "No other mountain in Japan is as tall as Mt. Fuji."
+    ]
+  },
+  {
+    "id": "10-324-2",
+    "chapter": 10,
+    "prompt": "日本には富士山より高い山はない。",
+    "answers": [
+      "No other mountain in Japan is higher than Mt. Fuji.",
+      "No other mountain in Japan is taller than Mt. Fuji."
+    ]
+  },
+  {
+    "id": "10-325-1",
+    "chapter": 10,
+    "prompt": "ケンは何よりもサッカーに興味がある。",
+    "answers": [
+      "Ken is more interested in soccer than anything else."
+    ]
+  },
+  {
+    "id": "10-325-2",
+    "chapter": 10,
+    "prompt": "ケンは私たちの学校のどの生徒よりも速く走ることができる。",
+    "answers": [
+      "Ken can run faster than any other student in our school."
+    ]
+  },
+  {
+    "id": "11-326",
+    "chapter": 11,
+    "prompt": "サラがすてきなシャーペンをくれたんだけど，なくしてしまった。",
+    "answers": [
+      "Sara gave me a nice mechanical pencil, but I have lost it.",
+      "Sara gave me a nice mechanical pencil, but I lost it.",
+      "Sara gave me a nice mechanical pencil, but I can’t find it."
+    ]
+  },
+  {
+    "id": "11-327-1",
+    "chapter": 11,
+    "prompt": "シャーペンが壊れた。今日買わないと。",
+    "answers": [
+      "My mechanical pencil is broken. I have to buy one today.",
+      "My mechanical pencil is broken. I have to get one today."
+    ]
+  },
+  {
+    "id": "11-327-2",
+    "chapter": 11,
+    "prompt": "私は緑茶より紅茶が好きだ。",
+    "answers": [
+      "I prefer black tea to green tea.",
+      "I prefer black tea to green."
+    ]
+  },
+  {
+    "id": "11-328-1",
+    "chapter": 11,
+    "prompt": "私の上着は小さすぎるから，新しいものを買う必要がある。",
+    "answers": [
+      "Since my jacket is too small, I need to buy a new one.",
+      "Since my jacket is too small, I need to buy a different one."
+    ]
+  },
+  {
+    "id": "11-328-2",
+    "chapter": 11,
+    "prompt": "電池が切れている。新しいのと交換しないと。",
+    "answers": [
+      "The batteries are dead. I need to replace them with new ones.",
+      "The batteries are dead. I need to replace them with fresh ones.",
+      "The batteries are dead. I need to replace them with new batteries.",
+      "The batteries are dead. I need to replace them with fresh batteries."
+    ]
+  },
+  {
+    "id": "11-328-3",
+    "chapter": 11,
+    "prompt": "新しいジーンズを買ったほうがいいよ。今はいているのは短すぎる。",
+    "answers": [
+      "You should buy a new pair of jeans. The ones you’re wearing now are too short.",
+      "You should buy a new pair of jeans. The jeans you ’re wearing now are too short."
+    ]
+  },
+  {
+    "id": "11-329",
+    "chapter": 11,
+    "prompt": "神奈川の人口は大阪の人口よりも多い。",
+    "answers": [
+      "The population of Kanagawa is larger than that of Osaka."
+    ]
+  },
+  {
+    "id": "11-330-1",
+    "chapter": 11,
+    "prompt": "一般的に，アメリカでの給料は日本より高い。",
+    "answers": [
+      "In general, salaries in the US are higher than those in Japan."
+    ]
+  },
+  {
+    "id": "11-330-2",
+    "chapter": 11,
+    "prompt": "この国の習慣は日本とは大きく異なる。",
+    "answers": [
+      "The customs of this country are very different from those of Japan."
+    ]
+  },
+  {
+    "id": "11-331",
+    "chapter": 11,
+    "prompt": "会議の出席者はその新しい提案に同意した。",
+    "answers": [
+      "Those present at the meeting agreed to the new proposal.",
+      "People present at the meeting agreed to the new proposal."
+    ]
+  },
+  {
+    "id": "11-332",
+    "chapter": 11,
+    "prompt": "彼らは戦争で亡くなった人々に祈りを捧げた。",
+    "answers": [
+      "They prayed for those who died in the war.",
+      "They prayed for people who died in the war."
+    ]
+  },
+  {
+    "id": "11-333",
+    "chapter": 11,
+    "prompt": "子どもたちは私たちの未来であり，そのように扱われるべきだ。",
+    "answers": [
+      "Children are our future and should be treated as such."
+    ]
+  },
+  {
+    "id": "11-334",
+    "chapter": 11,
+    "prompt": "すしや天ぷらのような日本料理を楽しむことができる。",
+    "answers": [
+      "You can enjoy Japanese food such as sushi and tempura."
+    ]
+  },
+  {
+    "id": "11-335",
+    "chapter": 11,
+    "prompt": "朝，バスがよく遅れるので困っている。",
+    "answers": [
+      "It bothers me that the bus is often late in the morning."
+    ]
+  },
+  {
+    "id": "11-336-1",
+    "chapter": 11,
+    "prompt": "「外見は重要じゃない。」 「私はそうは思わない。 」",
+    "answers": [
+      "“It doesn’t matter what you look like.” “I don’t agree.”"
+    ]
+  },
+  {
+    "id": "11-336-2",
+    "chapter": 11,
+    "prompt": "彼女がどこの出身かは関係ない。",
+    "answers": [
+      "It makes no difference where she is from."
+    ]
+  },
+  {
+    "id": "11-337",
+    "chapter": 11,
+    "prompt": "この街で雨がこんなに降るのはおかしいと思う。",
+    "answers": [
+      "I find it strange that it rains so much in this city.",
+      "I find it unusual that it rains so much in this city.",
+      "I find it odd that it rains so much in this city."
+    ]
+  },
+  {
+    "id": "11-338",
+    "chapter": 11,
+    "prompt": "大統領は来月の首脳会談に出席することを明言している。",
+    "answers": [
+      "The President has made it clear that he will attend the summit next month."
+    ]
+  },
+  {
+    "id": "11-339",
+    "chapter": 11,
+    "prompt": "日本では，女性が子育てをするのが当たり前だと思っている人がいまだにいる。",
+    "answers": [
+      "In Japan, some people still take it for granted that women should raise children."
+    ]
+  },
+  {
+    "id": "11-340",
+    "chapter": 11,
+    "prompt": "みんなが明日，自分の昼食を持ってくるように取り計らってくれますか。",
+    "answers": [
+      "Could you see to it that everyone brings their lunch tomorrow?"
+    ]
+  },
+  {
+    "id": "11-341-1",
+    "chapter": 11,
+    "prompt": "サラの絵は私のよりずっといい。",
+    "answers": [
+      "Sara’s painting is much better than mine."
+    ]
+  },
+  {
+    "id": "11-341-2",
+    "chapter": 11,
+    "prompt": "彼の目と彼女の目が合った。",
+    "answers": [
+      "His eyes met hers."
+    ]
+  },
+  {
+    "id": "11-341-3",
+    "chapter": 11,
+    "prompt": "選ぶのは彼らだ。",
+    "answers": [
+      "The choice is theirs."
+    ]
+  },
+  {
+    "id": "11-342",
+    "chapter": 11,
+    "prompt": "彼女のあのバッグはとてもかっこいい。",
+    "answers": [
+      "That bag of hers is very cool.",
+      "That bag she has is very cool.",
+      "The bag she owns is very cool."
+    ]
+  },
+  {
+    "id": "11-343",
+    "chapter": 11,
+    "prompt": "修学旅行は本当に楽しかった。",
+    "answers": [
+      "I really enjoyed myself during the school trip."
+    ]
+  },
+  {
+    "id": "11-344",
+    "chapter": 11,
+    "prompt": "私はぬれた床で滑ってけがをした。",
+    "answers": [
+      "I slipped on the wet floor and hurt myself."
+    ]
+  },
+  {
+    "id": "11-345",
+    "chapter": 11,
+    "prompt": "私が留守の間，行儀よくしていてほしい。",
+    "answers": [
+      "I expect you to behave yourself while I’m away."
+    ]
+  },
+  {
+    "id": "11-346",
+    "chapter": 11,
+    "prompt": "座ってくつろいでください。",
+    "answers": [
+      "Sit down and make yourself at home."
+    ]
+  },
+  {
+    "id": "11-347",
+    "chapter": 11,
+    "prompt": "その少女は独力でそのアプリを作った。",
+    "answers": [
+      "The girl created the app by herself."
+    ]
+  },
+  {
+    "id": "11-348-1",
+    "chapter": 11,
+    "prompt": "これはここだけの話です。",
+    "answers": [
+      "This is between us.",
+      "This is between ourselves."
+    ]
+  },
+  {
+    "id": "11-348-2",
+    "chapter": 11,
+    "prompt": "これはここだけの話です。",
+    "answers": [
+      "This is between you and me."
+    ]
+  },
+  {
+    "id": "11-349",
+    "chapter": 11,
+    "prompt": "彼は自転車を盗まれた後，怒りで我を忘れた。",
+    "answers": [
+      "He was beside himself with anger after his bike was stolen."
+    ]
+  },
+  {
+    "id": "11-350",
+    "chapter": 11,
+    "prompt": "その写真を見て，私は思わず笑ってしまった。",
+    "answers": [
+      "The picture made me laugh in spite of myself."
+    ]
+  },
+  {
+    "id": "11-351",
+    "chapter": 11,
+    "prompt": "AI は単なるツールであって，それ自体は解決策ではない。",
+    "answers": [
+      "AI is just a tool, not a solution in itself."
+    ]
+  },
+  {
+    "id": "11-352-1",
+    "chapter": 11,
+    "prompt": "これはイマイチかも。別のものを見せてもらえますか。",
+    "answers": [
+      "This might not be so good. Could you show me another?"
+    ]
+  },
+  {
+    "id": "11-352-2",
+    "chapter": 11,
+    "prompt": "私のいとこは仕事を辞め，別の仕事を探している。",
+    "answers": [
+      "My cousin quit his job and is looking for another one."
+    ]
+  },
+  {
+    "id": "11-353",
+    "chapter": 11,
+    "prompt": "結果が出るまであと 2 週間待たなければならない。",
+    "answers": [
+      "I’ll have to wait another two weeks for the results.",
+      "I’ll have to wait two more weeks for the results."
+    ]
+  },
+  {
+    "id": "11-354",
+    "chapter": 11,
+    "prompt": "恋愛と結婚は別のものだという人もいる。",
+    "answers": [
+      "Some say romance is one thing, marriage is another."
+    ]
+  },
+  {
+    "id": "11-355",
+    "chapter": 11,
+    "prompt": "パーティーの招待客が次々とやって来た。",
+    "answers": [
+      "The party guests came in one after another."
+    ]
+  },
+  {
+    "id": "11-356",
+    "chapter": 11,
+    "prompt": "私は 2 匹の犬を飼っていて，1 匹は茶色，もう 1 匹は黒だ。",
+    "answers": [
+      "I have two dogs; one is brown, and the other is black.",
+      "I have two dogs; one is brown, and the other one is black."
+    ]
+  },
+  {
+    "id": "11-357",
+    "chapter": 11,
+    "prompt": "この本はほかの本よりもおもしろそうだ。",
+    "answers": [
+      "This book seems more interesting than the others.",
+      "This book seems more interesting than the rest."
+    ]
+  },
+  {
+    "id": "11-358",
+    "chapter": 11,
+    "prompt": "野菜が好きな人もいるが，嫌いな人もいる。",
+    "answers": [
+      "Some people like vegetables, but others do not.",
+      "Certain people like vegetables, but others do not."
+    ]
+  },
+  {
+    "id": "11-359",
+    "chapter": 11,
+    "prompt": "他人の気持ちを考えることが大切だ。",
+    "answers": [
+      "It is important to consider the feelings of others."
+    ]
+  },
+  {
+    "id": "11-360-1",
+    "chapter": 11,
+    "prompt": "私の両親は共働きです。",
+    "answers": [
+      "Both of my parents work."
+    ]
+  },
+  {
+    "id": "11-360-2",
+    "chapter": 11,
+    "prompt": "私の両親は共働きです。",
+    "answers": [
+      "Both my parents work."
+    ]
+  },
+  {
+    "id": "11-361",
+    "chapter": 11,
+    "prompt": "あなたたちのどちらかが，これらのバッグを運ぶのを手伝ってくれる？",
+    "answers": [
+      "Can either of you help me carry these bags?"
+    ]
+  },
+  {
+    "id": "11-362-1",
+    "chapter": 11,
+    "prompt": "どちらの答えも正しくない。",
+    "answers": [
+      "Neither of the answers is right.",
+      "None of the answers is right."
+    ]
+  },
+  {
+    "id": "11-362-2",
+    "chapter": 11,
+    "prompt": "どちらの答えも正しくない。",
+    "answers": [
+      "Neither answer is right.",
+      "No answer is right."
+    ]
+  },
+  {
+    "id": "11-363",
+    "chapter": 11,
+    "prompt": "私たちは誰も中国語がわからない。",
+    "answers": [
+      "None of us understands Chinese.",
+      "No one here understands Chinese."
+    ]
+  },
+  {
+    "id": "11-364",
+    "chapter": 11,
+    "prompt": "私たちはどちらの提案にも同意しません。",
+    "answers": [
+      "We do not agree to either of the proposals.",
+      "We do not agree to any of the proposals."
+    ]
+  },
+  {
+    "id": "11-365-1",
+    "chapter": 11,
+    "prompt": "それぞれの家には花でいっぱいの庭がある。",
+    "answers": [
+      "Each of the houses has a garden full of flowers."
+    ]
+  },
+  {
+    "id": "11-365-2",
+    "chapter": 11,
+    "prompt": "それぞれの家には花でいっぱいの庭がある。",
+    "answers": [
+      "Each house has a garden full of flowers.",
+      "Every house has a garden full of flowers."
+    ]
+  },
+  {
+    "id": "11-366",
+    "chapter": 11,
+    "prompt": "２人の少女がお互いに手を振っている。",
+    "answers": [
+      "Two girls are waving to each other.",
+      "Two girls are waving at each other."
+    ]
+  },
+  {
+    "id": "11-367",
+    "chapter": 11,
+    "prompt": "長時間労働を減らすために，あらゆる努力がなされなければならない。",
+    "answers": [
+      "Every effort must be made to reduce long working hours.",
+      "All efforts must be made to reduce long working hours."
+    ]
+  },
+  {
+    "id": "11-368",
+    "chapter": 11,
+    "prompt": "オリンピックは４年ごとに開かれる。",
+    "answers": [
+      "The Olympic Games take place every four years."
+    ]
+  },
+  {
+    "id": "11-369",
+    "chapter": 11,
+    "prompt": "私たちの学校は隔年で多くの留学生を受け入れている。",
+    "answers": [
+      "Our school welcomes many international students every other year.",
+      "Our school welcomes many international students every two years."
+    ]
+  },
+  {
+    "id": "11-370",
+    "chapter": 11,
+    "prompt": "それは私たちが議論していることとは何の関係もない。",
+    "answers": [
+      "That has nothing to do with what we’re discussing."
+    ]
+  },
+  {
+    "id": "11-371-1",
+    "chapter": 11,
+    "prompt": "私のコンピューターはどこか調子が悪い。",
+    "answers": [
+      "There is something wrong with my computer."
+    ]
+  },
+  {
+    "id": "11-371-2",
+    "chapter": 11,
+    "prompt": "私のコンピューターはどこか調子が悪い。",
+    "answers": [
+      "Something is wrong with my computer."
+    ]
+  },
+  {
+    "id": "11-372",
+    "chapter": 11,
+    "prompt": "彼は私の故郷ではちょっとした英雄だ。",
+    "answers": [
+      "He is something of a hero in my hometown.",
+      "He is kind of a hero in my hometown."
+    ]
+  },
+  {
+    "id": "11-373",
+    "chapter": 11,
+    "prompt": "ナオミは歌はあまり得意ではないが，友達とカラオケを楽しむ。",
+    "answers": [
+      "Naomi is not much of a singer, but she enjoys karaoke with her friends."
+    ]
+  },
+  {
+    "id": "12-374-1",
+    "chapter": 12,
+    "prompt": "世界中で難民が急速に増加している。",
+    "answers": [
+      "The number of refugees in the world is increasing rapidly."
+    ]
+  },
+  {
+    "id": "12-374-2",
+    "chapter": 12,
+    "prompt": "世界中で難民が急速に増加している。",
+    "answers": [
+      "The number of refugees in the world has been increasing rapidly."
+    ]
+  },
+  {
+    "id": "12-375-1",
+    "chapter": 12,
+    "prompt": "何人かの生徒が，今週末に公民館でボランティア活動をします。",
+    "answers": [
+      "A number of students are volunteering at the community center this weekend."
+    ]
+  },
+  {
+    "id": "12-375-2",
+    "chapter": 12,
+    "prompt": "とても多くの観光客が史跡を見るために私たちの市を訪れる。",
+    "answers": [
+      "A large number of tourists visit our city to see its historical sites.",
+      "A lot of tourists visit our city to see its historical sites."
+    ]
+  },
+  {
+    "id": "12-376",
+    "chapter": 12,
+    "prompt": "生徒の大半は多くの時間を勉強に費やしている。",
+    "answers": [
+      "Most students spend a lot of time studying.",
+      "Most of the students spend a lot of time studying.",
+      "The majority of students spend a lot of time studying."
+    ]
+  },
+  {
+    "id": "12-377",
+    "chapter": 12,
+    "prompt": "私のクラスメートの 1 人が模擬国連部を立ち上げようとしている。",
+    "answers": [
+      "One of my classmates is starting a Model United Nations club.",
+      "A classmate of mine is starting a Model United Nations club."
+    ]
+  },
+  {
+    "id": "12-378",
+    "chapter": 12,
+    "prompt": "80%を超える中学生がスマートフォンを持っている。",
+    "answers": [
+      "Over 80% of junior high school students have a smartphone."
+    ]
+  },
+  {
+    "id": "12-379",
+    "chapter": 12,
+    "prompt": "日本の３分の２は森林で覆われている。",
+    "answers": [
+      "Two-thirds of Japan is covered with forest."
+    ]
+  },
+  {
+    "id": "12-380",
+    "chapter": 12,
+    "prompt": "どなたか質問やコメントはありますか。",
+    "answers": [
+      "Does anyone have any questions or comments?",
+      "Does anybody have any questions or comments?"
+    ]
+  },
+  {
+    "id": "12-381",
+    "chapter": 12,
+    "prompt": "誰も悪くない。",
+    "answers": [
+      "No one is to blame."
+    ]
+  },
+  {
+    "id": "12-382",
+    "chapter": 12,
+    "prompt": "近頃は何でも値段が高い。",
+    "answers": [
+      "Everything is expensive these days."
+    ]
+  },
+  {
+    "id": "12-383",
+    "chapter": 12,
+    "prompt": "この国の貧しい人々には，もっと教育の機会が必要だ。",
+    "answers": [
+      "The poor in this country need more educational opportunities.",
+      "The poor in this country require more educational opportunities."
+    ]
+  },
+  {
+    "id": "12-384",
+    "chapter": 12,
+    "prompt": "数学は私の好きな科目だ。",
+    "answers": [
+      "Mathematics is my favorite subject.",
+      "Math is my favorite subject.",
+      "Maths is my favorite subject."
+    ]
+  },
+  {
+    "id": "12-385",
+    "chapter": 12,
+    "prompt": "国連は国際情勢において重要な役割を果たしている。",
+    "answers": [
+      "The United Nations plays an important role in international affairs."
+    ]
+  },
+  {
+    "id": "12-386-1",
+    "chapter": 12,
+    "prompt": "友達とトランプをするのは楽しい。",
+    "answers": [
+      "Playing cards with friends is fun."
+    ]
+  },
+  {
+    "id": "12-386-2",
+    "chapter": 12,
+    "prompt": "机の上にある２冊の本は私のものです。",
+    "answers": [
+      "The two books on the desk are mine."
+    ]
+  },
+  {
+    "id": "12-387",
+    "chapter": 12,
+    "prompt": "ソーシャルメディアには誤った情報がたくさんある。",
+    "answers": [
+      "There is a lot of false information on social media.",
+      "There is a lot of incorrect information on social media.",
+      "There is a lot of wrong information on social media."
+    ]
+  },
+  {
+    "id": "12-388",
+    "chapter": 12,
+    "prompt": "期末テストの準備をするのに 3 日間は十分ではない。",
+    "answers": [
+      "Three days is not enough time to prepare for the final exam."
+    ]
+  },
+  {
+    "id": "12-389-1",
+    "chapter": 12,
+    "prompt": "助けが必要な人は先生に援助を求めることができる。",
+    "answers": [
+      "Anyone who needs help can ask their teacher for assistance.",
+      "Anyone that needs help can ask their teacher for assistance.",
+      "Those who need help can ask their teacher for assistance.",
+      "People who need help can ask their teacher for assistance."
+    ]
+  },
+  {
+    "id": "12-389-2",
+    "chapter": 12,
+    "prompt": "近年，キャンプを楽しむ人が増えてきた。",
+    "answers": [
+      "The number of people who enjoy camping has increased in recent years.",
+      "The number of those who enjoy camping has increased in recent years."
+    ]
+  },
+  {
+    "id": "13-390",
+    "chapter": 13,
+    "prompt": "彼は返事を待ったが，１つも来なかった。",
+    "answers": [
+      "He waited for a reply, but none came.",
+      "He waited for a reply, but nothing came."
+    ]
+  },
+  {
+    "id": "13-391-1",
+    "chapter": 13,
+    "prompt": "私の近所にはコンビニが１つもない。",
+    "answers": [
+      "There are no convenience stores in my neighborhood.",
+      "There is no convenience store in my neighborhood."
+    ]
+  },
+  {
+    "id": "13-391-2",
+    "chapter": 13,
+    "prompt": "私の近所にはコンビニが１つもない。",
+    "answers": [
+      "There are not any convenience stores in my neighborhood.",
+      "There is not a convenience store in my neighborhood."
+    ]
+  },
+  {
+    "id": "13-392-1",
+    "chapter": 13,
+    "prompt": "私たちは２人ともピアノが上手に弾けない。",
+    "answers": [
+      "Neither of us can play the piano very well."
+    ]
+  },
+  {
+    "id": "13-392-2",
+    "chapter": 13,
+    "prompt": "「私はホラー映画が好きではありません。 」 「私も好きではありません。 」",
+    "answers": [
+      "“I don’t like horror movies.” “(Me,) neither.”"
+    ]
+  },
+  {
+    "id": "13-393-1",
+    "chapter": 13,
+    "prompt": "すべての高卒生が大学に進学するわけではない。",
+    "answers": [
+      "Not all high school graduates go on to college."
+    ]
+  },
+  {
+    "id": "13-393-2",
+    "chapter": 13,
+    "prompt": "すべての高卒生が大学に進学するわけではない。",
+    "answers": [
+      "Not every high school graduate goes on to college."
+    ]
+  },
+  {
+    "id": "13-394-1",
+    "chapter": 13,
+    "prompt": "すべての人が英語を学ぶ必要があるというわけではないと思う。",
+    "answers": [
+      "I do not don’t think that everyone needs to learn English.",
+      "I do not don’t think that everybody needs to learn English."
+    ]
+  },
+  {
+    "id": "13-394-2",
+    "chapter": 13,
+    "prompt": "すべての人が英語を学ぶ必要があるというわけではないと思う。",
+    "answers": [
+      "I do not don’t think that all people need to learn English."
+    ]
+  },
+  {
+    "id": "13-395",
+    "chapter": 13,
+    "prompt": "私たちは質と量の両方に重点を置くことはできない。",
+    "answers": [
+      "We cannot focus on both quality and quantity.",
+      "We can’t focus on both quality and quantity."
+    ]
+  },
+  {
+    "id": "13-396",
+    "chapter": 13,
+    "prompt": "お金がいつも幸せをもたらすとは限らない。",
+    "answers": [
+      "Money does not always bring happiness."
+    ]
+  },
+  {
+    "id": "13-397",
+    "chapter": 13,
+    "prompt": "大都会での生活はわくわくするが，誰にとってもそうとは限らない。",
+    "answers": [
+      "Living in a big city is exciting, but not necessarily for everyone."
+    ]
+  },
+  {
+    "id": "13-398",
+    "chapter": 13,
+    "prompt": "１年間留学することは簡単ではないと思う。",
+    "answers": [
+      "I do not don’t think it is easy to study abroad for a year.",
+      "I do not don’t think it is simple to study abroad for a year."
+    ]
+  },
+  {
+    "id": "13-399-1",
+    "chapter": 13,
+    "prompt": "電車には乗客はほとんどいなかった。",
+    "answers": [
+      "There were few passengers on the train."
+    ]
+  },
+  {
+    "id": "13-399-2",
+    "chapter": 13,
+    "prompt": "ナオミの知り合いはこの街にごくわずかしかいない。",
+    "answers": [
+      "Naomi knows very few people in this city.",
+      "Naomi knows hardly any people in this city."
+    ]
+  },
+  {
+    "id": "13-400-1",
+    "chapter": 13,
+    "prompt": "プレゼンの準備をする時間がほとんどなかった。",
+    "answers": [
+      "I had little time to prepare for the presentation."
+    ]
+  },
+  {
+    "id": "13-400-2",
+    "chapter": 13,
+    "prompt": "詩を書いた経験はごくわずかしかない。",
+    "answers": [
+      "I have very little experience in writing poetry.",
+      "I have hardly any experience in writing poetry."
+    ]
+  },
+  {
+    "id": "13-401",
+    "chapter": 13,
+    "prompt": "彼はとても早口で，言っていることがほとんど理解できなかった。",
+    "answers": [
+      "He was talking so fast that I could hardly understand what he was saying.",
+      "He was talking so fast that I could scarcely understand what he was saying.",
+      "He was talking so fast that I could barely understand what he was saying."
+    ]
+  },
+  {
+    "id": "13-402",
+    "chapter": 13,
+    "prompt": "雨のため公園にはほとんど人がいない。",
+    "answers": [
+      "There are hardly any people in the park because of the rain."
+    ]
+  },
+  {
+    "id": "13-403-1",
+    "chapter": 13,
+    "prompt": "私の姉は健康的な食生活を維持したいのでファストフードをほとんど食べない。",
+    "answers": [
+      "My sister seldom eats fast food because she wants to maintain a healthy diet.",
+      "My sister rarely eats fast food because she wants to maintain a healthy diet."
+    ]
+  },
+  {
+    "id": "13-403-2",
+    "chapter": 13,
+    "prompt": "ほとんど学校に遅刻しないのですが，今日は例外でした。",
+    "answers": [
+      "I am rarely late for school, but today was an exception.",
+      "I am seldom late for school, but today was an exception."
+    ]
+  },
+  {
+    "id": "13-404",
+    "chapter": 13,
+    "prompt": "彼女が誕生日に何を欲しがっているのか全然わからない。",
+    "answers": [
+      "I have no idea what she wants for her birthday.",
+      "I have no clue what she wants for her birthday."
+    ]
+  },
+  {
+    "id": "13-405",
+    "chapter": 13,
+    "prompt": "スマートフォンがあるので，百科事典はもはや必要ない。",
+    "answers": [
+      "Thanks to smartphones, we no longer need encyclopedias.",
+      "Thanks to smartphones, we no longer use encyclopedias.",
+      "Thanks to smartphones, we no longer require encyclopedias."
+    ]
+  },
+  {
+    "id": "13-406",
+    "chapter": 13,
+    "prompt": "サッカー部でいちばんうまいのは，他でもない，キャプテンのケンだ。",
+    "answers": [
+      "The best player on the soccer team is none other than the captain, Ken."
+    ]
+  },
+  {
+    "id": "13-407",
+    "chapter": 13,
+    "prompt": "彼は私の自転車をただで直してくれた。",
+    "answers": [
+      "He fixed my bike for free.",
+      "He fixed my bike for nothing."
+    ]
+  },
+  {
+    "id": "13-408",
+    "chapter": 13,
+    "prompt": "すし店では新鮮な魚だけが使われる。",
+    "answers": [
+      "Nothing but fresh fish is used in sushi restaurants."
+    ]
+  },
+  {
+    "id": "13-409",
+    "chapter": 13,
+    "prompt": "私の弟はテレビゲームばかりしている。",
+    "answers": [
+      "My brother does nothing but play video games.",
+      "My brother does nothing except play video games."
+    ]
+  },
+  {
+    "id": "13-410",
+    "chapter": 13,
+    "prompt": "悪天候のため，私たちは旅行を中止するしかなかった。",
+    "answers": [
+      "We had no choice but to cancel our trip due to bad weather."
+    ]
+  },
+  {
+    "id": "13-411",
+    "chapter": 13,
+    "prompt": "試験は決して簡単ではなかった。",
+    "answers": [
+      "The exam was anything but easy.",
+      "The exam was far from easy."
+    ]
+  },
+  {
+    "id": "13-412",
+    "chapter": 13,
+    "prompt": "結果は決して満足のいくものではなかった。",
+    "answers": [
+      "The results were far from satisfactory.",
+      "The results were anything but satisfactory."
+    ]
+  },
+  {
+    "id": "13-413-1",
+    "chapter": 13,
+    "prompt": "サラは決して私にうそをつく人ではない。",
+    "answers": [
+      "Sara is the last person who would lie to me."
+    ]
+  },
+  {
+    "id": "13-413-2",
+    "chapter": 13,
+    "prompt": "サラは決して私にうそをつく人ではない。",
+    "answers": [
+      "Sara is the last person to lie to me."
+    ]
+  },
+  {
+    "id": "13-414",
+    "chapter": 13,
+    "prompt": "次の会議の日程は未定です。",
+    "answers": [
+      "The date of the next meeting is yet to be determined.",
+      "The date of the next meeting has yet to be determined."
+    ]
+  },
+  {
+    "id": "13-415",
+    "chapter": 13,
+    "prompt": "多くの難題がまだ解決されていない。",
+    "answers": [
+      "Many challenges remain to be resolved.",
+      "Many challenges are yet to be resolved.",
+      "Many challenges still need to be resolved."
+    ]
+  },
+  {
+    "id": "13-416-1",
+    "chapter": 13,
+    "prompt": "絵を描いている時，私はストレスから解放される。",
+    "answers": [
+      "When I paint, I am free of stress.",
+      "When I paint, I am free from stress."
+    ]
+  },
+  {
+    "id": "13-416-2",
+    "chapter": 13,
+    "prompt": "木曜日は入場無料です。",
+    "answers": [
+      "Admission is free on Thursdays.",
+      "Admission is free of charge on Thursdays."
+    ]
+  },
+  {
+    "id": "13-417",
+    "chapter": 13,
+    "prompt": "今朝は寝坊してバスに乗り損ねた。",
+    "answers": [
+      "I failed to catch the bus this morning because I overslept."
+    ]
+  },
+  {
+    "id": "13-418",
+    "chapter": 13,
+    "prompt": "近所の人に会ったら必ずあいさつします。",
+    "answers": [
+      "I never fail to say hello to my neighbors when I see them.",
+      "I never forget to say hello to my neighbors when I see them."
+    ]
+  },
+  {
+    "id": "13-419",
+    "chapter": 13,
+    "prompt": "私は毎晩必ずソーシャルメディアをチェックする。",
+    "answers": [
+      "I check my social media every night without fail."
+    ]
+  },
+  {
+    "id": "13-420",
+    "chapter": 13,
+    "prompt": "私の家族は映画に行けば必ずポップコーンを買う。",
+    "answers": [
+      "My family never goes to the movies without buying popcorn.",
+      "My family never goes to the movies without getting popcorn."
+    ]
+  },
+  {
+    "id": "13-421",
+    "chapter": 13,
+    "prompt": "試験期間中に生徒がストレスを感じるのはよくあることだ。",
+    "answers": [
+      "It’s not unusual for students to feel stressed during exam periods.",
+      "It's quite usual for students to feel stressed during exam period s."
+    ]
+  },
+  {
+    "id": "14-422",
+    "chapter": 14,
+    "prompt": "京都にいる間に，私たちは清水寺を訪れて写真をたくさん撮った。",
+    "answers": [
+      "While in Kyoto, we visited Kiyomizu-dera Temple and took lots of pictures.",
+      "When in Kyoto, we visited Kiyomizu-dera Temple and took lots of pictures."
+    ]
+  },
+  {
+    "id": "14-423",
+    "chapter": 14,
+    "prompt": "この町で夜 10 時以降に開いている店は， たとえあるとしても， ほとんどない。",
+    "answers": [
+      "There are few, if any, stores open after ten o’clock at night in this town."
+    ]
+  },
+  {
+    "id": "14-424",
+    "chapter": 14,
+    "prompt": "私は，たとえあるとしても，めったにコーヒーを飲まない。",
+    "answers": [
+      "I seldom, if ever, drink coffee."
+    ]
+  },
+  {
+    "id": "14-425",
+    "chapter": 14,
+    "prompt": "サラは辛いものが苦手だ。どちらかと言えば，マイルドな味を好む。",
+    "answers": [
+      "Sara doesn’t like spicy food. If anything, she prefers mild flavors."
+    ]
+  },
+  {
+    "id": "14-426",
+    "chapter": 14,
+    "prompt": "長編小説とまではいかなくても，短編小説は英語で読んでみるべきだ。",
+    "answers": [
+      "You should try to read short stories, if not novels, in English."
+    ]
+  },
+  {
+    "id": "14-427-1",
+    "chapter": 14,
+    "prompt": "私はいつもカフェでラテを注文するのですが，妹もそうです。",
+    "answers": [
+      "I always order a latte at cafés, and so does my sister."
+    ]
+  },
+  {
+    "id": "14-427-2",
+    "chapter": 14,
+    "prompt": "「ベイエリアのアウトレットモールに行ったことがある。 」「私も行ったことがある。 」",
+    "answers": [
+      "“I’ve been to an outlet mall in the Bay Area.” “So have I.”"
+    ]
+  },
+  {
+    "id": "14-428-1",
+    "chapter": 14,
+    "prompt": "「映画の結末がわからなかった。 」 「私もわからなかった。 」",
+    "answers": [
+      "“I didn’t understand the ending of the movie.” “Neither did I.”",
+      "“I didn’t understand the ending of the movie.” “Nor did I.”"
+    ]
+  },
+  {
+    "id": "14-428-2",
+    "chapter": 14,
+    "prompt": "「海外へ行ったことがない。 」 「私もないです。 」",
+    "answers": [
+      "“I’ve never been abroad.” “Neither have I.”",
+      "“I’ve never been abroad.” “Nor have I.”"
+    ]
+  },
+  {
+    "id": "14-429",
+    "chapter": 14,
+    "prompt": "学校でのいじめは，生徒だけで取り組むには難しすぎる問題だ。",
+    "answers": [
+      "Bullying in schools is too difficult an issue for students to tackle alone.",
+      "Bullying in schools is too hard an issue for students to tackle alone.",
+      "Bullying in schools is too big an issue for students to tackle alone.",
+      "Bullying in schools is too serious an issue for students to tackle alone.",
+      "Bullying in schools is too complex an issue for students to tackle alone."
+    ]
+  },
+  {
+    "id": "14-430-1",
+    "chapter": 14,
+    "prompt": "彼はお金持ちだけれども，いつもディスカウントストアで買い物をする。",
+    "answers": [
+      "Rich as he is, he always shops at discount stores.",
+      "Rich though he is, he always shops at discount stores."
+    ]
+  },
+  {
+    "id": "14-430-2",
+    "chapter": 14,
+    "prompt": "夏は好きだけれど，この暑さには耐えられない。",
+    "answers": [
+      "Much as I like summer, I can’t stand this heat.",
+      "Much though I like summer, I can’t stand this heat."
+    ]
+  },
+  {
+    "id": "14-431",
+    "chapter": 14,
+    "prompt": "最近になって初めて電子マネーの便利さに気がついた。",
+    "answers": [
+      "Only recently have I realized the convenience of electronic money.",
+      "Only now have I realized the convenience of electronic money.",
+      "Only recently did I realize the convenience of electronic money.",
+      "Only now did I realize the convenience of electronic money."
+    ]
+  },
+  {
+    "id": "14-432",
+    "chapter": 14,
+    "prompt": "まさかここで君に会えるとは思ってもみなかった。",
+    "answers": [
+      "Never did I expect to see you here.",
+      "Little did I expect to see you here."
+    ]
+  },
+  {
+    "id": "14-433",
+    "chapter": 14,
+    "prompt": "私の大好きなバンドが，私の街でライブをするなんてまったく知らなかった。",
+    "answers": [
+      "Little did I know that my favorite band would be performing live in my city."
+    ]
+  },
+  {
+    "id": "14-434-1",
+    "chapter": 14,
+    "prompt": "彼は読書を楽しむだけでなく，物語を書くことも楽しむ。",
+    "answers": [
+      "Not only does he enjoy reading books, but he also enjoys writing stories.",
+      "Not only does he love reading books, but he also loves writing stories.",
+      "Not only does he like reading books, but he also likes writing stories."
+    ]
+  },
+  {
+    "id": "14-434-2",
+    "chapter": 14,
+    "prompt": "彼女は英語だけでなく，中国語も習っている。",
+    "answers": [
+      "Not only is she learning English, but she is also learning Chinese.",
+      "Not only is she studying English, but she is also studying Chinese."
+    ]
+  },
+  {
+    "id": "14-435",
+    "chapter": 14,
+    "prompt": "家を出るとすぐ，大雨が降り始めた。",
+    "answers": [
+      "No sooner had I left the house than it started raining heavily."
+    ]
+  },
+  {
+    "id": "14-436",
+    "chapter": 14,
+    "prompt": "彼女が料理を終えた途端，招待客が家に到着した。",
+    "answers": [
+      "Hardly had she finished cooking when [before] guests arrived at her house."
+    ]
+  },
+  {
+    "id": "14-437-1",
+    "chapter": 14,
+    "prompt": "ケンが毎週末，友人たちとしているのはフットサルだ。",
+    "answers": [
+      "It is futsal that Ken plays every weekend with his friends."
+    ]
+  },
+  {
+    "id": "14-437-2",
+    "chapter": 14,
+    "prompt": "あなたがこの夏に訪れる予定なのはサンディエゴですか。",
+    "answers": [
+      "Is it San Diego that you plan to visit this summer?"
+    ]
+  },
+  {
+    "id": "14-438",
+    "chapter": 14,
+    "prompt": "いつも電気を消し忘れるのは誰？",
+    "answers": [
+      "Who is it that keeps forgetting to turn off the lights?"
+    ]
+  },
+  {
+    "id": "14-439",
+    "chapter": 14,
+    "prompt": "ケーキが失敗したのは，レシピ通りにしなかったからだ。",
+    "answers": [
+      "It was because I didn’t follow the recipe that my cake failed."
+    ]
+  },
+  {
+    "id": "14-440-1",
+    "chapter": 14,
+    "prompt": "そのコンサートに行かなかったことを本当に後悔している。",
+    "answers": [
+      "I do regret not going to the concert.",
+      "I truly regret not going to the concert.",
+      "I really regret not going to the concert.",
+      "I deeply regret not going to the concert."
+    ]
+  },
+  {
+    "id": "14-440-2",
+    "chapter": 14,
+    "prompt": "昨日，確かに公園でケンを見かけた。",
+    "answers": [
+      "I did see Ken in the park yesterday.",
+      "I certainly saw Ken in the park yesterday.",
+      "I definitely saw Ken in the park yesterday."
+    ]
+  },
+  {
+    "id": "14-441",
+    "chapter": 14,
+    "prompt": "オーストラリアの首都はいったいどこなのだろう？",
+    "answers": [
+      "What on earth is the capital of Australia?"
+    ]
+  },
+  {
+    "id": "14-442",
+    "chapter": 14,
+    "prompt": "これはまさに私が図書館で探していた本だ。",
+    "answers": [
+      "This is the very book I’ve been looking for at the library."
+    ]
+  },
+  {
+    "id": "14-443-1",
+    "chapter": 14,
+    "prompt": "韓国語はまったくわかりません。",
+    "answers": [
+      "I don’t understand Korean at all.",
+      "I can’t understand Korean at all."
+    ]
+  },
+  {
+    "id": "14-443-2",
+    "chapter": 14,
+    "prompt": "韓国語はまったくわかりません。",
+    "answers": [
+      "I don’t understand Korean in the least.",
+      "I can’t understand Korean even a little."
+    ]
+  },
+  {
+    "id": "14-444",
+    "chapter": 14,
+    "prompt": "私は決して専門家ではありませんが，このコーヒーは本当においしいと思う。",
+    "answers": [
+      "I am by no means an expert, but this coffee tastes really good to me."
+    ]
+  },
+  {
+    "id": "14-445",
+    "chapter": 14,
+    "prompt": "彼女の能力に何の疑いも抱いていません。",
+    "answers": [
+      "I have no doubt whatever about her ability.",
+      "I have no doubt whatsoever about her ability.",
+      "I have no doubts whatever about her ability.",
+      "I have no doubts whatsoever about her ability."
+    ]
+  },
+  {
+    "id": "5-100",
+    "chapter": 5,
+    "prompt": "私の夢は IT エンジニアになることだ。",
+    "answers": [
+      "My dream is to become an IT engineer.",
+      "My dream is to be an IT engineer."
+    ]
+  },
+  {
+    "id": "5-101",
+    "chapter": 5,
+    "prompt": "生徒が勉強と部活を両立させるのは簡単ではない。",
+    "answers": [
+      "It is not easy for students to balance their studies and club activities."
+    ]
+  },
+  {
+    "id": "5-102",
+    "chapter": 5,
+    "prompt": "翻訳アプリは外国人とのコミュニケーションをより簡単にしてくれる。",
+    "answers": [
+      "Translation apps make it easier to communicate with people from other countries."
+    ]
+  },
+  {
+    "id": "5-103",
+    "chapter": 5,
+    "prompt": "困ったときには，相談する誰かが必要だ。",
+    "answers": [
+      "When you are in trouble, you need someone to talk to.",
+      "When you are in trouble, you need someone to talk with.",
+      "When you are in trouble, you need someone to speak to.",
+      "When you are in trouble, you need someone to speak with."
+    ]
+  },
+  {
+    "id": "5-104",
+    "chapter": 5,
+    "prompt": "私は情報を得るためにインターネットを使う。",
+    "answers": [
+      "I use the internet to get information.",
+      "I use the internet to find information.",
+      "I use the internet to gather information."
+    ]
+  },
+  {
+    "id": "5-105",
+    "chapter": 5,
+    "prompt": "元気そうで何よりです。",
+    "answers": [
+      "I’m glad to see you looking so well."
+    ]
+  },
+  {
+    "id": "5-106",
+    "chapter": 5,
+    "prompt": "ハンバーガー１個のためにこんなに長く待つなんて， 私たちどうかしているね。",
+    "answers": [
+      "We must be crazy to wait this long for a burger."
+    ]
+  },
+  {
+    "id": "5-107",
+    "chapter": 5,
+    "prompt": "目が覚めると，道向かいの公園はすっかり雪に覆われていた。",
+    "answers": [
+      "I woke up to find that snow had completely covered the park across the street.",
+      "I woke up and found that snow had completely covered the park across the street."
+    ]
+  },
+  {
+    "id": "5-108",
+    "chapter": 5,
+    "prompt": "学校に急いで行ったが，休日だと気づいただけだった。",
+    "answers": [
+      "I rushed to school, only to realize it was a holiday."
+    ]
+  },
+  {
+    "id": "5-109",
+    "chapter": 5,
+    "prompt": "ネット上に個人情報を投稿しないように気をつけなさい。",
+    "answers": [
+      "Be careful not to post personal information online.",
+      "Be careful not to put personal information online."
+    ]
+  },
+  {
+    "id": "5-110",
+    "chapter": 5,
+    "prompt": "傘をどこかに置き忘れてきたようだ。",
+    "answers": [
+      "I seem to have left my umbrella somewhere.",
+      "I seem to have lost my umbrella somewhere."
+    ]
+  },
+  {
+    "id": "5-111",
+    "chapter": 5,
+    "prompt": "将来の仕事はまだ決めていませんが，近いうちに決めたいと思っています。",
+    "answers": [
+      "I haven’t decided on my future career yet, but I hope to soon."
+    ]
+  },
+  {
+    "id": "5-112",
+    "chapter": 5,
+    "prompt": "その男性は何を着ようか考えている。",
+    "answers": [
+      "The man is thinking about what to wear.",
+      "The man is thinking about how to dress."
+    ]
+  },
+  {
+    "id": "5-113",
+    "chapter": 5,
+    "prompt": "ほとんどの生徒はコンピューターの使い方を知っている。",
+    "answers": [
+      "Most students know how to use computers."
+    ]
+  },
+  {
+    "id": "5-114-1",
+    "chapter": 5,
+    "prompt": "子どもがスマートフォンを持つのはいい考えだ。",
+    "answers": [
+      "It is a good idea for children to have a smartphone.",
+      "It is a good idea for children to own a smartphone."
+    ]
+  },
+  {
+    "id": "5-114-2",
+    "chapter": 5,
+    "prompt": "インターンシップとは学生が会社で働く機会のことだ。",
+    "answers": [
+      "An internship is an opportunity for a student to work for a company."
+    ]
+  },
+  {
+    "id": "5-115-1",
+    "chapter": 5,
+    "prompt": "親切にも友達が試験前にノートを貸してくれた。",
+    "answers": [
+      "It was kind of my friend to lend me her notebook before the exam.",
+      "It was nice of my friend to lend me her notebook before the exam.",
+      "It was good of my friend to lend me her notebook before the exam.",
+      "It was thoughtful of my friend to lend me her notebook before the exam.",
+      "It was generous of my friend to lend me her notebook before the exam."
+    ]
+  },
+  {
+    "id": "5-115-2",
+    "chapter": 5,
+    "prompt": "身体障害者用駐車場に駐車するなんて，その運転手は配慮に欠けている。",
+    "answers": [
+      "It is thoughtless of the driver to park in the disabled parking spot."
+    ]
+  },
+  {
+    "id": "5-116-1",
+    "chapter": 5,
+    "prompt": "日本の企業は従業員に忠誠心を求める。",
+    "answers": [
+      "Japanese companies want their employees to be loyal."
+    ]
+  },
+  {
+    "id": "5-116-2",
+    "chapter": 5,
+    "prompt": "食堂で私たちと一緒に昼食をいかがでしょうか。",
+    "answers": [
+      "We would like you to join us for lunch in the cafeteria."
+    ]
+  },
+  {
+    "id": "5-117-1",
+    "chapter": 5,
+    "prompt": "今日では，生徒に給食を全部食べさせる教師はほとんどいない。",
+    "answers": [
+      "Today, few teachers make students eat all of their school meals."
+    ]
+  },
+  {
+    "id": "5-117-2",
+    "chapter": 5,
+    "prompt": "君の冗談はいつも笑える。",
+    "answers": [
+      "Your jokes always make me laugh.",
+      "Your jokes always make us laugh."
+    ]
+  },
+  {
+    "id": "5-118",
+    "chapter": 5,
+    "prompt": "その女性はウエイターに一杯の水を持ってきてもらった。",
+    "answers": [
+      "The woman had a waiter bring her a glass of water.",
+      "The woman had a server bring her a glass of water."
+    ]
+  },
+  {
+    "id": "5-119",
+    "chapter": 5,
+    "prompt": "２つの理由があります。説明いたします。",
+    "answers": [
+      "There are two reasons. Let me explain."
+    ]
+  },
+  {
+    "id": "5-120",
+    "chapter": 5,
+    "prompt": "母はいつも弟に野菜を食べさせる。",
+    "answers": [
+      "My mother always gets my brother to eat vegetables."
+    ]
+  },
+  {
+    "id": "5-121",
+    "chapter": 5,
+    "prompt": "ケンはサラが学校の図書館に入るのを見た。",
+    "answers": [
+      "Ken saw Sara enter the school library.",
+      "Ken watched Sara enter the school library."
+    ]
+  },
+  {
+    "id": "5-122",
+    "chapter": 5,
+    "prompt": "肩に何かが触れたような気がして，私は悲鳴を上げた。",
+    "answers": [
+      "I felt something touch my shoulder, and I screamed.",
+      "I sensed something touch my shoulder, and I screamed."
+    ]
+  },
+  {
+    "id": "5-123",
+    "chapter": 5,
+    "prompt": "子どもたちは美術館の前に並ばされた。",
+    "answers": [
+      "The children were made to line up in front of the museum."
+    ]
+  },
+  {
+    "id": "5-124",
+    "chapter": 5,
+    "prompt": "容疑者が混雑した公園に入るのが目撃された。",
+    "answers": [
+      "The suspect was seen to enter the crowded park."
+    ]
+  },
+  {
+    "id": "5-125-1",
+    "chapter": 5,
+    "prompt": "タブレットは持ち運びやすく使いやすい。",
+    "answers": [
+      "Tablets are easy to carry and use."
+    ]
+  },
+  {
+    "id": "5-125-2",
+    "chapter": 5,
+    "prompt": "数学の問題は練習しないと解くのが難しい。",
+    "answers": [
+      "Math problems are difficult to solve without practice.",
+      "Math problems are hard to solve without practice.",
+      "Math problems are tough to solve without practice.",
+      "Math problems are challenging to solve without practice."
+    ]
+  },
+  {
+    "id": "5-126",
+    "chapter": 5,
+    "prompt": "本日，G7 の首脳が広島を訪問することになっている。",
+    "answers": [
+      "The G7 leaders are to visit Hiroshima today."
+    ]
+  },
+  {
+    "id": "5-127",
+    "chapter": 5,
+    "prompt": "目標を達成するためには，きちんと計画を立てなければならない。",
+    "answers": [
+      "If you are to achieve your goals, you have to plan properly.",
+      "If you aim to achieve your goals, you have to plan properly."
+    ]
+  },
+  {
+    "id": "5-128",
+    "chapter": 5,
+    "prompt": "その少年が公園に着くと，友達の姿はどこにもなかった。",
+    "answers": [
+      "When the boy arrived at the park, his friends were nowhere to be seen.",
+      "When the boy arrived at the park, his friends were nowhere to be found."
+    ]
+  },
+  {
+    "id": "5-129",
+    "chapter": 5,
+    "prompt": "「あなたは日本国外で暮らしたいですか。」 「どちらとも言えません。 」",
+    "answers": [
+      "“Would you like to live outside Japan?” “Yes and no.”"
+    ]
+  },
+  {
+    "id": "5-130-1",
+    "chapter": 5,
+    "prompt": "健康でいるにはバランスのとれた食事をとることが重要だ。",
+    "answers": [
+      "It is important to eat a balanced diet in order to stay healthy.",
+      "It is important to eat a balanced diet so as to stay healthy."
+    ]
+  },
+  {
+    "id": "5-130-2",
+    "chapter": 5,
+    "prompt": "他人の気持ちを傷つけないように，言葉を慎重に選ぶべきだ。",
+    "answers": [
+      "We should choose our words carefully in order not to hurt the feelings  of others."
+    ]
+  },
+  {
+    "id": "5-131-1",
+    "chapter": 5,
+    "prompt": "彼は親切にも年配の女性のためにドアを開けておいた。",
+    "answers": [
+      "He was kind enough to hold the door open for the elderly woman."
+    ]
+  },
+  {
+    "id": "5-131-2",
+    "chapter": 5,
+    "prompt": "彼は親切にも年配の女性のためにドアを開けておいた。",
+    "answers": [
+      "He was so kind as to hold the door open for the elderly woman."
+    ]
+  },
+  {
+    "id": "5-131-3",
+    "chapter": 5,
+    "prompt": "彼女は強いので簡単にはあきらめない。",
+    "answers": [
+      "She is strong enough not to give up easily.",
+      "She is tough enough not to give up easily."
+    ]
+  },
+  {
+    "id": "5-132",
+    "chapter": 5,
+    "prompt": "今週はあまりに忙しくてプロジェクトの手伝いができない。",
+    "answers": [
+      "I’m too busy to help with the project this week."
+    ]
+  },
+  {
+    "id": "5-133-1",
+    "chapter": 5,
+    "prompt": "チャットを始めるにはアイコンをクリックするだけでいい。",
+    "answers": [
+      "All you have to do is click on the icon to start chatting."
+    ]
+  },
+  {
+    "id": "5-133-2",
+    "chapter": 5,
+    "prompt": "チャットを始めるにはアイコンをクリックするだけでいい。",
+    "answers": [
+      "You only have to click on the icon to start chatting.",
+      "You only need to click on the icon to start chatting."
+    ]
+  },
+  {
+    "id": "5-134",
+    "chapter": 5,
+    "prompt": "実を言うと，私は歌があまり得意ではない。",
+    "answers": [
+      "To tell the truth, I’m not very good at singing.",
+      "To tell you the truth, I’m not very good at singing.",
+      "To be honest, I’m not very good at singing."
+    ]
+  },
+  {
+    "id": "5-135",
+    "chapter": 5,
+    "prompt": "さらに悪いことに，その女性はバスに乗り遅れた。",
+    "answers": [
+      "To make matters worse, the woman missed her bus."
+    ]
+  },
+  {
+    "id": "5-136",
+    "chapter": 5,
+    "prompt": "貧困が子どもの教育に影響を与えることは言うまでもない。",
+    "answers": [
+      "Needless to say, poverty affects children’s education."
+    ]
+  },
+  {
+    "id": "5-137",
+    "chapter": 5,
+    "prompt": "インターネットは，いわば，異文化への入り口だ。",
+    "answers": [
+      "The internet is, so to speak, a gateway to different cultures.",
+      "The internet is, as it were, a gateway to different cultures.",
+      "The internet is, in a way, a gateway to different cultures."
+    ]
+  },
+  {
+    "id": "5-138",
+    "chapter": 5,
+    "prompt": "母国語の英語はもちろんのこと，ナオミはフランス語も流ちょうに話す。",
+    "answers": [
+      "Naomi speaks French fluently, to say nothing of her native English."
+    ]
+  },
+  {
+    "id": "6-139",
+    "chapter": 6,
+    "prompt": "異文化について学ぶことは大切だ。",
+    "answers": [
+      "Learning about different cultures is important.",
+      "Learning about other cultures is important.",
+      "Learning about foreign cultures is important."
+    ]
+  },
+  {
+    "id": "6-140",
+    "chapter": 6,
+    "prompt": "スマートフォンを使い過ぎると目を痛めることがある。",
+    "answers": [
+      "Using a smartphone too much can damage your eyes.",
+      "Using a smartphone too long can damage your eyes."
+    ]
+  },
+  {
+    "id": "6-141",
+    "chapter": 6,
+    "prompt": "私のお気に入りの気晴らしは小説を読むことだ。",
+    "answers": [
+      "My favorite pastime is reading novels.",
+      "My favorite pastime is reading stories."
+    ]
+  },
+  {
+    "id": "6-142",
+    "chapter": 6,
+    "prompt": "留学することで視野を広げることができる。",
+    "answers": [
+      "You can broaden your horizons by studying abroad.",
+      "You can broaden your horizons by studying overseas.",
+      "You can broaden your horizons through studying abroad.",
+      "You can broaden your horizons through studying overseas."
+    ]
+  },
+  {
+    "id": "6-143",
+    "chapter": 6,
+    "prompt": "外国へ行く前に自国の文化について学ぶことが大切だ。",
+    "answers": [
+      "It is important to learn about our own culture before going abroad.",
+      "It is important to learn about our own culture before going overseas.",
+      "It is important to learn about our own culture before visiting other countries."
+    ]
+  },
+  {
+    "id": "6-144",
+    "chapter": 6,
+    "prompt": "私は音楽を聴くのが好きだ。",
+    "answers": [
+      "I am fond of listening to music."
+    ]
+  },
+  {
+    "id": "6-145",
+    "chapter": 6,
+    "prompt": "私はイギリス留学に興味がある。",
+    "answers": [
+      "I am interested in studying in the UK."
+    ]
+  },
+  {
+    "id": "6-146",
+    "chapter": 6,
+    "prompt": "仕事が増えなければ，貧困解消の見込みはない。",
+    "answers": [
+      "Without more jobs, we have no chance of ending poverty."
+    ]
+  },
+  {
+    "id": "6-147",
+    "chapter": 6,
+    "prompt": "クラスメートと一緒に慈善活動のためにお金を募ったことを誇りに思う。",
+    "answers": [
+      "I’m proud of having raised money for charity with my classmates."
+    ]
+  },
+  {
+    "id": "6-148",
+    "chapter": 6,
+    "prompt": "両親に子ども扱いされるのはうんざりだ。",
+    "answers": [
+      "I’m tired of being treated like a child by my parents."
+    ]
+  },
+  {
+    "id": "6-149",
+    "chapter": 6,
+    "prompt": "自転車に乗っているときにヘルメットを着用しないのはとても危険だ。",
+    "answers": [
+      "Not wearing a helmet while cycling is very dangerous.",
+      "Not using a helmet while cycling is very dangerous."
+    ]
+  },
+  {
+    "id": "6-150",
+    "chapter": 6,
+    "prompt": "個人情報の漏えいが懸念されている。",
+    "answers": [
+      "There are concerns about personal information being leaked."
+    ]
+  },
+  {
+    "id": "6-151",
+    "chapter": 6,
+    "prompt": "花火を見るのを楽しみにしていた。",
+    "answers": [
+      "I was looking forward to seeing the fireworks.",
+      "I was looking forward to watching the fireworks."
+    ]
+  },
+  {
+    "id": "6-152-1",
+    "chapter": 6,
+    "prompt": "高齢者は電子機器を使うことに慣れていない。",
+    "answers": [
+      "The elderly are not used to using electronic devices.",
+      "The elderly are not accustomed to using electronic devices.",
+      "The elderly are not familiar with using electronic devices."
+    ]
+  },
+  {
+    "id": "6-152-2",
+    "chapter": 6,
+    "prompt": "スマートフォンは友達や家族とコミュニケーションをとるのに使える。",
+    "answers": [
+      "Smartphones can be used to communicate with friends and family.",
+      "Smartphones can be used to contact friends and family.",
+      "Smartphones can be used for communicating with friends and family.",
+      "Smartphones can help you to communicate with friends and family."
+    ]
+  },
+  {
+    "id": "6-153",
+    "chapter": 6,
+    "prompt": "早起きに慣れるのにしばらく時間がかかるかもしれない。",
+    "answers": [
+      "It may take a while to get used to getting up early.",
+      "It may take a while to get accustomed to getting up early.",
+      "It may take a while to get used to waking up early.",
+      "It may take a while to get accustomed to waking up early."
+    ]
+  },
+  {
+    "id": "6-154",
+    "chapter": 6,
+    "prompt": "公共の場所での喫煙に反対する人は多い。",
+    "answers": [
+      "Many people object to smoking in public places."
+    ]
+  },
+  {
+    "id": "6-155",
+    "chapter": 6,
+    "prompt": "かっこいい服を選ぶことに関してはナオミがいちばんだ。",
+    "answers": [
+      "Naomi is the best when it comes to choosing stylish clothes."
+    ]
+  },
+  {
+    "id": "6-156",
+    "chapter": 6,
+    "prompt": "今週末にビーチに行くのはどうだろう？",
+    "answers": [
+      "What do you say to going to the beach this weekend?"
+    ]
+  },
+  {
+    "id": "6-157",
+    "chapter": 6,
+    "prompt": "今夜は勉強する気がしない。",
+    "answers": [
+      "I don’t feel like studying tonight."
+    ]
+  },
+  {
+    "id": "6-158",
+    "chapter": 6,
+    "prompt": "私を見るとすぐに，彼は方向を変えて道を渡り始めた。",
+    "answers": [
+      "On seeing me, he changed direction and started to cross the street."
+    ]
+  },
+  {
+    "id": "6-159",
+    "chapter": 6,
+    "prompt": "この本は読む価値がある。",
+    "answers": [
+      "This book is worth reading."
+    ]
+  },
+  {
+    "id": "6-160",
+    "chapter": 6,
+    "prompt": "彼女は一度話し始めると止められない。",
+    "answers": [
+      "There is no stopping her once she starts talking.",
+      "There is no interrupting her once she starts talking."
+    ]
+  },
+  {
+    "id": "6-161",
+    "chapter": 6,
+    "prompt": "彼からのメッセージの返信を待っても無駄だ。",
+    "answers": [
+      "It is no use waiting for him to text back.",
+      "It is no good waiting for him to text back.",
+      "It is useless to wait for him to text back.",
+      "It is pointless to wait for him to text back."
+    ]
+  },
+  {
+    "id": "6-162",
+    "chapter": 6,
+    "prompt": "樹木保護の助けとなるよう，紙をリサイクルすべきなのは言うまでもない。",
+    "answers": [
+      "It goes without saying that we should recycle paper to help save trees."
+    ]
+  },
+  {
+    "id": "7-163-1",
+    "chapter": 7,
+    "prompt": "多くの製品はリサイクル素材から作られている。",
+    "answers": [
+      "Many products are made from recycled materials."
+    ]
+  },
+  {
+    "id": "7-163-2",
+    "chapter": 7,
+    "prompt": "出生率の低下はよく議論される問題だ。",
+    "answers": [
+      "The declining birth rate is a much-discussed issue.",
+      "The falling birth rate is a much-discussed issue.",
+      "The decreasing birth rate is a much-discussed issue."
+    ]
+  },
+  {
+    "id": "7-164-1",
+    "chapter": 7,
+    "prompt": "一人暮らしの高齢者が増えている。",
+    "answers": [
+      "The number of elderly people living alone is increasing."
+    ]
+  },
+  {
+    "id": "7-164-2",
+    "chapter": 7,
+    "prompt": "外国語で書かれたメニューを提供しているレストランもある。",
+    "answers": [
+      "Some restaurants offer menus written in foreign languages."
+    ]
+  },
+  {
+    "id": "7-165",
+    "chapter": 7,
+    "prompt": "キッチンから強いにおいがする。",
+    "answers": [
+      "There is a strong smell coming from the kitchen."
+    ]
+  },
+  {
+    "id": "7-166",
+    "chapter": 7,
+    "prompt": "いすにバッグが置き忘れてあり，女性がそれを手に取ろうとしている。",
+    "answers": [
+      "There is a bag left on the chair, and the woman is picking it up.",
+      "There is a bag left behind on the chair, and the woman is picking it up."
+    ]
+  },
+  {
+    "id": "7-167",
+    "chapter": 7,
+    "prompt": "犬が飼い主のもとに走って来た。",
+    "answers": [
+      "The dog came running to his owner."
+    ]
+  },
+  {
+    "id": "7-168",
+    "chapter": 7,
+    "prompt": "子どもは親の影響を受けて育つ。",
+    "answers": [
+      "Children grow up influenced by their parents."
+    ]
+  },
+  {
+    "id": "7-169",
+    "chapter": 7,
+    "prompt": "お待たせしてしまって申し訳ありません。",
+    "answers": [
+      "I’m sorry to have kept you waiting.",
+      "I'm sorry to have made you wait."
+    ]
+  },
+  {
+    "id": "7-170",
+    "chapter": 7,
+    "prompt": "何か進展があれば随時私に知らせておいてください。",
+    "answers": [
+      "Please keep me informed of any developments."
+    ]
+  },
+  {
+    "id": "7-171",
+    "chapter": 7,
+    "prompt": "昨夜のコンサートで先生が踊っているのを見た。",
+    "answers": [
+      "I saw my teacher dancing at the concert last night.",
+      "I noticed my teacher dancing at the concert last night."
+    ]
+  },
+  {
+    "id": "7-172",
+    "chapter": 7,
+    "prompt": "私は名前を呼ばれて辺りを見回した。",
+    "answers": [
+      "I heard my name called and looked around."
+    ]
+  },
+  {
+    "id": "7-173",
+    "chapter": 7,
+    "prompt": "昨夜のコンサートで先生は踊っているところを見られた。",
+    "answers": [
+      "My teacher was seen dancing at the concert last night.",
+      "My teacher was caught dancing at the concert last night."
+    ]
+  },
+  {
+    "id": "7-174-1",
+    "chapter": 7,
+    "prompt": "写真を撮られるのが好きではない人もいる。",
+    "answers": [
+      "Some people do not like having their picture taken.",
+      "Some people do not like getting their picture taken."
+    ]
+  },
+  {
+    "id": "7-174-2",
+    "chapter": 7,
+    "prompt": "私はローマの地下鉄で財布を盗まれた。",
+    "answers": [
+      "I had my wallet stolen on the subway in Rome."
+    ]
+  },
+  {
+    "id": "7-174-3",
+    "chapter": 7,
+    "prompt": "明日までにこのレポートを仕上げる必要がある。",
+    "answers": [
+      "I need to get this paper finished by tomorrow.",
+      "I need to get this paper done by tomorrow.",
+      "I need to get this paper completed by tomorrow."
+    ]
+  },
+  {
+    "id": "7-175",
+    "chapter": 7,
+    "prompt": "私は何とか英語で意思を伝えることができた。",
+    "answers": [
+      "I managed to make myself understood in English."
+    ]
+  },
+  {
+    "id": "7-176",
+    "chapter": 7,
+    "prompt": "騒音の中，私は自分の声を届けるために大声を出さなければならなかった。",
+    "answers": [
+      "I had to shout to make myself heard above the noise."
+    ]
+  },
+  {
+    "id": "7-177",
+    "chapter": 7,
+    "prompt": "ケンは涙を流しながらその映画を見た。",
+    "answers": [
+      "Ken watched the movie with tears running down his face."
+    ]
+  },
+  {
+    "id": "7-178",
+    "chapter": 7,
+    "prompt": "その女性は腕を組んで立っている。",
+    "answers": [
+      "The woman is standing with her arms crossed.",
+      "The woman is standing with her arms folded."
+    ]
+  },
+  {
+    "id": "7-179",
+    "chapter": 7,
+    "prompt": "彼らは今週末の吹奏楽演奏会の練習で忙しい。",
+    "answers": [
+      "They are busy practicing for the brass band concert this weekend.",
+      "They are busy preparing for the brass band concert this weekend."
+    ]
+  },
+  {
+    "id": "7-180",
+    "chapter": 7,
+    "prompt": "多くの子どもはスクリーンを見るのに時間を使い過ぎだ。",
+    "answers": [
+      "Many children spend too much time looking at screens.",
+      "Many children waste too much time looking at screens."
+    ]
+  },
+  {
+    "id": "7-181",
+    "chapter": 7,
+    "prompt": "多くの家庭が子どもの教育費の支払いに苦労している。",
+    "answers": [
+      "Many families have difficulty paying for their children’s education.",
+      "Many families face difficulty paying for their children’s education."
+    ]
+  },
+  {
+    "id": "7-182",
+    "chapter": 7,
+    "prompt": "その男性はカフェで新聞を読みながらコーヒーを飲んでいる。",
+    "answers": [
+      "The man is drinking coffee, reading a newspaper in a café.",
+      "The man is drinking coffee, reading a paper in a café."
+    ]
+  },
+  {
+    "id": "7-183",
+    "chapter": 7,
+    "prompt": "アプリの使い方がわからず，友達に助けを求めた。",
+    "answers": [
+      "Not knowing how to use the app, I asked my friends for help.",
+      "Without knowing how to use the app, I asked my friends for help."
+    ]
+  },
+  {
+    "id": "7-184",
+    "chapter": 7,
+    "prompt": "本を読み終えて，図書館に返却した。",
+    "answers": [
+      "Having finished reading the book, I returned it to the library.",
+      "After finishing reading the book, I returned it to the library."
+    ]
+  },
+  {
+    "id": "7-185",
+    "chapter": 7,
+    "prompt": "山の上から見ると，街はとても小さく見える。",
+    "answers": [
+      "Seen from the top of the mountain, the city looks very small.",
+      "Viewed from the top of the mountain, the city looks very small."
+    ]
+  },
+  {
+    "id": "7-186",
+    "chapter": 7,
+    "prompt": "祝日だったので，通りはとてもにぎやかだった。",
+    "answers": [
+      "It being a public holiday, the streets were very busy."
+    ]
+  },
+  {
+    "id": "7-187",
+    "chapter": 7,
+    "prompt": "いろいろ考えると，私たちは空港までタクシーで行ったほうがいい。",
+    "answers": [
+      "All things considered, we should take a taxi to the airport."
+    ]
+  },
+  {
+    "id": "7-188",
+    "chapter": 7,
+    "prompt": "一般的に言って，人は変化を好まないものだ。",
+    "answers": [
+      "Generally speaking, people do not like change."
+    ]
+  },
+  {
+    "id": "7-189",
+    "chapter": 7,
+    "prompt": "ソーシャルメディアの影響を考慮すると， 個人情報を共有しないことが重要だ。",
+    "answers": [
+      "Considering the impact of social media, it is important to avoid sharing personal information.",
+      "Given the impact of social media, it is important to avoid sharing personal information.",
+      "Considering the influence of social media, it is important to avoid sharing personal information.",
+      "Given the influence of social media, it is important to avoid sharing personal information."
+    ]
+  },
+  {
+    "id": "7-190",
+    "chapter": 7,
+    "prompt": "外見から判断すると，彼はスポーツが得意かもしれない。",
+    "answers": [
+      "Judging from his appearance, I think he might be good at sports.",
+      "Judging by his appearance, I think he might be good at sports."
+    ]
+  },
+  {
+    "id": "8-191-1",
+    "chapter": 8,
+    "prompt": "その国では 18 歳以上の人は誰でも投票できる。",
+    "answers": [
+      "Anyone who is 18 years or older can vote in the country.",
+      "Anyone that is 18 years or older can vote in the country."
+    ]
+  },
+  {
+    "id": "8-191-2",
+    "chapter": 8,
+    "prompt": "学習を楽しくする教育アプリがある。",
+    "answers": [
+      "There are educational apps that make learning fun.",
+      "There are educational apps which make learning fun.",
+      "There are educational apps to make learning fun."
+    ]
+  },
+  {
+    "id": "8-192-1",
+    "chapter": 8,
+    "prompt": "君が必要な情報はネットで見つけることができる。",
+    "answers": [
+      "You can find the information that you need online.",
+      "You can find the information which you need online.",
+      "You can find the information you need online."
+    ]
+  },
+  {
+    "id": "8-192-2",
+    "chapter": 8,
+    "prompt": "ヨーロッパにはいつか訪れたい国がたくさんある。",
+    "answers": [
+      "There are many [a lot of] countries in Europe I would like to visit someday.",
+      "There are many [a lot of] countries in Europe I want to visit someday.",
+      "There are many [a lot of] countries in Europe I wish to visit someday.",
+      "There are many [a lot of] countries in Europe I hope to visit someday."
+    ]
+  },
+  {
+    "id": "8-193-1",
+    "chapter": 8,
+    "prompt": "お兄さんがオーストラリアに留学している友達がいる。",
+    "answers": [
+      "I have a friend whose brother is studying in Australia.",
+      "I have a friend whose sibling is studying in Australia."
+    ]
+  },
+  {
+    "id": "8-193-2",
+    "chapter": 8,
+    "prompt": "田舎では，戸が開いている家をよく見かける。",
+    "answers": [
+      "In the countryside, it is common to see houses whose doors are open.",
+      "In the countryside, it is common to see homes whose doors are open."
+    ]
+  },
+  {
+    "id": "8-194-1",
+    "chapter": 8,
+    "prompt": "君がノートパソコンを持ち運ぶバッグはどこ？",
+    "answers": [
+      "Where is the bag in which you carry your laptop?"
+    ]
+  },
+  {
+    "id": "8-194-2",
+    "chapter": 8,
+    "prompt": "私にはいつでも頼れる友達がいる。",
+    "answers": [
+      "I have a friend who I can always count on.",
+      "I have a friend whom I can always count on.",
+      "I have a friend that I can always count on."
+    ]
+  },
+  {
+    "id": "8-195-1",
+    "chapter": 8,
+    "prompt": "看護師である私の兄は，市立病院に勤務しています。",
+    "answers": [
+      "My brother, who is a nurse, works at the city hospital.",
+      "My brother, a nurse, works at the city hospital."
+    ]
+  },
+  {
+    "id": "8-195-2",
+    "chapter": 8,
+    "prompt": "医療は誰もが必要とするものであり，それは基本的人権である。",
+    "answers": [
+      "Everyone needs medical care, which is a basic human right.",
+      "Everyone needs medical care, and it is a basic human right."
+    ]
+  },
+  {
+    "id": "8-196",
+    "chapter": 8,
+    "prompt": "多くの子どもがスマートフォンを使い過ぎており， そのことは彼らの健康に悪影響を及ぼすことがある。",
+    "answers": [
+      "Many children use their smartphones too much, which can have a negative impact on their health.",
+      "Many children use their smartphones too much, which may have a negative impact on their health.",
+      "Many children use their smartphones too much, which could have a negative impact on their health.",
+      "Many children use their smartphones too much, which might have a negative impact on their health."
+    ]
+  },
+  {
+    "id": "8-197",
+    "chapter": 8,
+    "prompt": "彼は電話に出ないかもしれないので， その場合はメッセージを残してください。",
+    "answers": [
+      "He may not answer the phone, in which case just leave a message."
+    ]
+  },
+  {
+    "id": "8-198",
+    "chapter": 8,
+    "prompt": "男性が地図を持って観光客のグループに道案内をしており，観光客は全員，熱心に聞いている。",
+    "answers": [
+      "A man is holding a map and giving directions to a group of tourists, all of whom are listening intently."
+    ]
+  },
+  {
+    "id": "8-199",
+    "chapter": 8,
+    "prompt": "私たちは 2 つの解決策を試したが，どちらもうまくいかなかった。",
+    "answers": [
+      "We tried two solutions, neither of which worked."
+    ]
+  },
+  {
+    "id": "8-200-1",
+    "chapter": 8,
+    "prompt": "人々が安心して暮らせる社会をつくらなければならない。",
+    "answers": [
+      "We have to create a society where people can live in peace."
+    ]
+  },
+  {
+    "id": "8-200-2",
+    "chapter": 8,
+    "prompt": "あれが昨日，この靴を購入した店だ。",
+    "answers": [
+      "That’s the store at which I bought these shoes yesterday.",
+      "That’s the shop at which I bought these shoes yesterday.",
+      "That’s the store in which I bought these shoes yesterday.",
+      "That's the shop in which I bought these shoes yesterday."
+    ]
+  },
+  {
+    "id": "8-201",
+    "chapter": 8,
+    "prompt": "彼女は私たちが座っている所へ走って来た。",
+    "answers": [
+      "She came running to where we were sitting."
+    ]
+  },
+  {
+    "id": "8-202",
+    "chapter": 8,
+    "prompt": "行ったことのない国を訪れたい。",
+    "answers": [
+      "I want to visit a country that I have never been to.",
+      "I want to visit a country which I have never been to.",
+      "I want to visit a nation that I have never been to.",
+      "I want to visit a nation which I have never been to."
+    ]
+  },
+  {
+    "id": "8-203",
+    "chapter": 8,
+    "prompt": "私たちは正解のない時代に生きている。",
+    "answers": [
+      "We live in an age when there are no right answers.",
+      "We live in an era when there are no right answers."
+    ]
+  },
+  {
+    "id": "8-204-1",
+    "chapter": 8,
+    "prompt": "サッカーがそれほど多くの国で人気があるのには十分な理由がある。",
+    "answers": [
+      "There are good reasons why soccer is popular in so many countries."
+    ]
+  },
+  {
+    "id": "8-204-2",
+    "chapter": 8,
+    "prompt": "サラは毎朝，オンライン英会話のレッスンを受けている。それで彼女は外国人観光客と流ちょうにコミュニケーションをとれる。",
+    "answers": [
+      "Sara takes online English conversation lessons every morning. That’s why she is able to communicate fluently with foreign tourists."
+    ]
+  },
+  {
+    "id": "8-205-1",
+    "chapter": 8,
+    "prompt": "文化の違いにより，人々のあいさつの仕方に違いがある。",
+    "answers": [
+      "There are differences in how people greet each other in different cultures."
+    ]
+  },
+  {
+    "id": "8-205-2",
+    "chapter": 8,
+    "prompt": "誕生日には，みんなで特別な夕食をとる。これが我が家の誕生日の祝い方だ。",
+    "answers": [
+      "On birthdays, we have a special dinner together. This is how we celebrate them in our family.",
+      "On birthdays, we have a special dinner together. That’s the way we celebrate them in our family."
+    ]
+  },
+  {
+    "id": "8-206",
+    "chapter": 8,
+    "prompt": "ケンはカフェ・ココで働いているの だが，そこはおいしいコーヒーをいれる。",
+    "answers": [
+      "Ken works at Café Coco, where they make great coffee."
+    ]
+  },
+  {
+    "id": "8-207",
+    "chapter": 8,
+    "prompt": "私たちは 2021 年に愛犬のレオを迎え，その年は三重に引っ越してきた年だった。",
+    "answers": [
+      "We adopted our dog Leo in 2021, when we moved to Mie.",
+      "We adopted our dog Leo in 2021, as we moved to Mie."
+    ]
+  },
+  {
+    "id": "8-208-1",
+    "chapter": 8,
+    "prompt": "重要なのは，すべての子どもたちに質の高い教育を提供することだ。",
+    "answers": [
+      "What matters is providing quality education for all children.",
+      "What counts is providing quality education for all children."
+    ]
+  },
+  {
+    "id": "8-208-2",
+    "chapter": 8,
+    "prompt": "探しているものをネットで見つけるのは簡単だ。",
+    "answers": [
+      "It is easy to find what you are looking for online.",
+      "It is easy to find what you are searching for online."
+    ]
+  },
+  {
+    "id": "8-208-3",
+    "chapter": 8,
+    "prompt": "君が言ったことをずっと考えている。",
+    "answers": [
+      "I’ve been thinking about what you said.",
+      "I’ve been thinking about what you told me."
+    ]
+  },
+  {
+    "id": "8-209",
+    "chapter": 8,
+    "prompt": "持っていたわずかなお金で，友達にささやかなプレゼントを買った。",
+    "answers": [
+      "I bought a small gift for my friend with what little money I had."
+    ]
+  },
+  {
+    "id": "8-210-1",
+    "chapter": 8,
+    "prompt": "厳しいと思っていた先生がいたのだが，親切な先生だとわかった。",
+    "answers": [
+      "There was a teacher who I thought was strict, but he turned out to be friendly.",
+      "There was a teacher that I thought was strict, but he turned out to be friendly.",
+      "There was a teacher whom I thought was strict, but he turned out to be friendly."
+    ]
+  },
+  {
+    "id": "8-210-2",
+    "chapter": 8,
+    "prompt": "人の話を聞くのは大切だが，最後は，自分がいちばんいいと思うことをやるしかない。",
+    "answers": [
+      "It is important to listen to others, but in the end, you have to do what you think is best.",
+      "It is important to listen to others, but in the end, you have to do what you believe is best.",
+      "It is important to listen to others, but in the end, you have to do what you feel is best."
+    ]
+  },
+  {
+    "id": "8-211-1",
+    "chapter": 8,
+    "prompt": "皆さんの応援があったからこそ，今の私があるのだと思います。",
+    "answers": [
+      "Thanks to your support, I’ve become what I am today.",
+      "Thanks to your support, I’ve become who I am today."
+    ]
+  },
+  {
+    "id": "8-211-2",
+    "chapter": 8,
+    "prompt": "今日の日本は 30 年前とは違う。",
+    "answers": [
+      "Japan today is not what it was thirty years ago."
+    ]
+  },
+  {
+    "id": "8-212",
+    "chapter": 8,
+    "prompt": "私たちはいわゆる情報化時代に生きている。",
+    "answers": [
+      "We live in what is called the Information Age.",
+      "We live in what we call the Information Age.",
+      "We live in what they call the Information Age.",
+      "We live in what you call the Information Age."
+    ]
+  },
+  {
+    "id": "8-213-1",
+    "chapter": 8,
+    "prompt": "本を読むのが好きだが，それは本が私を楽しませ，しかも新しいことを学べるからだ。",
+    "answers": [
+      "I like reading books because they entertain me, and what is more, I can learn new things."
+    ]
+  },
+  {
+    "id": "8-213-2",
+    "chapter": 8,
+    "prompt": "私は映画に遅れてしまい，さらに悪いことに，財布を家に忘れてきた。",
+    "answers": [
+      "I was late for the movie, and what was worse, I had left my wallet at home."
+    ]
+  },
+  {
+    "id": "8-214",
+    "chapter": 8,
+    "prompt": "ケンにはよくあることだが，彼はミーティングに遅刻した。",
+    "answers": [
+      "Ken was late for the meeting, as is often the case with him."
+    ]
+  },
+  {
+    "id": "8-215",
+    "chapter": 8,
+    "prompt": "ソーシャルメディアはあなたと同じ趣味を持つ人を見つけるのに役立つ。",
+    "answers": [
+      "Social media can help you find people who have the same hobbies as you.",
+      "Social media can help you find people who have the same hobbies as you do.",
+      "Social media can help you find people who have the same interests as you.",
+      "Social media can help you find people who have the same interests as you do."
+    ]
+  },
+  {
+    "id": "8-216",
+    "chapter": 8,
+    "prompt": "今，私たちが保護できないほど多くの，絶滅の危機に瀕した動物がいる。",
+    "answers": [
+      "There are more endangered animals than we can protect now."
+    ]
+  },
+  {
+    "id": "8-217",
+    "chapter": 8,
+    "prompt": "地域で助けを必要としている人は誰でも助けることが大切だ。",
+    "answers": [
+      "It is important to help whoever is in need in our community."
+    ]
+  },
+  {
+    "id": "8-218-1",
+    "chapter": 8,
+    "prompt": "一人旅では，したいことが何でもできる。",
+    "answers": [
+      "When you travel alone, you can do whatever you want.",
+      "When you travel alone, you can do anything you want.",
+      "When you travel alone, you can do what you want."
+    ]
+  },
+  {
+    "id": "8-218-2",
+    "chapter": 8,
+    "prompt": "何があっても，ずっと君の味方でいるよ。",
+    "answers": [
+      "I’ll always be there for you, whatever happens."
+    ]
+  },
+  {
+    "id": "8-218-3",
+    "chapter": 8,
+    "prompt": "誰が何と言おうと，私は決してあきらめない。",
+    "answers": [
+      "I’ll never give up, no matter what anyone says."
+    ]
+  },
+  {
+    "id": "8-219",
+    "chapter": 8,
+    "prompt": "君がどちらのルートをとっても，30 分かかるだろう。",
+    "answers": [
+      "Whichever route you take, it will take you 30 minutes.",
+      "Whichever route you choose, it will take you 30 minutes.",
+      "Whatever route you take, it will take you 30 minutes.",
+      "Whatever route you choose, it will take you 30 minutes."
+    ]
+  },
+  {
+    "id": "8-220",
+    "chapter": 8,
+    "prompt": "リラックスしたい時はいつも好きな音楽を聴く。",
+    "answers": [
+      "I listen to my favorite music whenever I want to relax.",
+      "I listen to my favorite music anytime I want to relax.",
+      "I listen to my favorite music when I want to relax."
+    ]
+  },
+  {
+    "id": "8-221-1",
+    "chapter": 8,
+    "prompt": "スマートフォンはとても軽いので，どこへ行くにも持ち運べる。",
+    "answers": [
+      "You can take a smartphone with you wherever you go because it is very light."
+    ]
+  },
+  {
+    "id": "8-221-2",
+    "chapter": 8,
+    "prompt": "日本のどこへ行っても，お寺や神社が見つかるでしょう。",
+    "answers": [
+      "Wherever you go in Japan, you will find temples and shrines."
+    ]
+  },
+  {
+    "id": "8-222-1",
+    "chapter": 8,
+    "prompt": "どんなに時間がかかっても，私たちはその問題を解決しなければならない。",
+    "answers": [
+      "However long it takes, we have to solve the problem."
+    ]
+  },
+  {
+    "id": "8-222-2",
+    "chapter": 8,
+    "prompt": "どんなに頑張っても，この数学の問題は解けそうにない。",
+    "answers": [
+      "No matter how hard I try, I can’t seem to solve this math problem."
+    ]
+  },
+  {
+    "id": "9-223-1",
+    "chapter": 9,
+    "prompt": "私たちはそのカフェで食事をしたかったが，混んでいたので，あきらめた。",
+    "answers": [
+      "We wanted to eat at the café, but it was crowded, so we gave up."
+    ]
+  },
+  {
+    "id": "9-223-2",
+    "chapter": 9,
+    "prompt": "テクノロジーが雇用を生み出すのは事実だが，そのために職を失う人もいる。",
+    "answers": [
+      "It is true that technology creates jobs, but some people lose their jobs because of it.",
+      "It is a fact that technology creates jobs, but some people lose their jobs because of it.",
+      "It is true that technology creates jobs, yet some people lose their jobs because of it.",
+      "It is a fact that technology creates jobs, yet some people lose their jobs because of it."
+    ]
+  },
+  {
+    "id": "9-224",
+    "chapter": 9,
+    "prompt": "彼は幸せを感じているが，それでも時に寂しさも感じる。",
+    "answers": [
+      "He feels happy, yet sometimes he feels lonely too.",
+      "He feels happy, but sometimes he feels lonely too."
+    ]
+  },
+  {
+    "id": "9-225",
+    "chapter": 9,
+    "prompt": "次の角を右に曲がると，博物館が見えるでしょう。",
+    "answers": [
+      "Turn right at the next corner, and you’ll see the museum."
+    ]
+  },
+  {
+    "id": "9-226",
+    "chapter": 9,
+    "prompt": "急がないと電車に乗り遅れるよ。",
+    "answers": [
+      "Hurry up, or you’ll be late for your train.",
+      "Hurry up, otherwise you’ll be late for your train."
+    ]
+  },
+  {
+    "id": "9-227",
+    "chapter": 9,
+    "prompt": "教育における AI の使用には賛否両論がある。",
+    "answers": [
+      "There are both pros and cons to using AI in education."
+    ]
+  },
+  {
+    "id": "9-228",
+    "chapter": 9,
+    "prompt": "飲酒運転は違法であるだけでなく非常に危険だ。",
+    "answers": [
+      "Drunk driving is not only illegal but also extremely dangerous."
+    ]
+  },
+  {
+    "id": "9-229",
+    "chapter": 9,
+    "prompt": "『羅生門』は小説ではなく，短編小説だ。",
+    "answers": [
+      "Rashomon is not a novel, but a short story.",
+      "Rashomon is a short story, not a novel."
+    ]
+  },
+  {
+    "id": "9-230",
+    "chapter": 9,
+    "prompt": "君かケンのどちらかが明日の朝食のパンを買って来る必要がある。",
+    "answers": [
+      "Either you or Ken needs to buy bread for tomorrow’s breakfast."
+    ]
+  },
+  {
+    "id": "9-231",
+    "chapter": 9,
+    "prompt": "実のところ，人間の行動は複雑だ。",
+    "answers": [
+      "The fact is that human behavior is complicated.",
+      "The truth is that human behavior is complicated.",
+      "The reality is that human behavior is complicated.",
+      "The fact remains that human behavior is complicated."
+    ]
+  },
+  {
+    "id": "9-232-1",
+    "chapter": 9,
+    "prompt": "そんなに多くの食べ物を廃棄しているという事実は大きな問題だ。",
+    "answers": [
+      "The fact that we waste so much food is a big problem."
+    ]
+  },
+  {
+    "id": "9-232-2",
+    "chapter": 9,
+    "prompt": "AI は人類にとって危険になる可能性がある。",
+    "answers": [
+      "There is a possibility that AI can be dangerous to humans.",
+      "There is a chance that AI can be dangerous to humans.",
+      "There is a risk that AI can be dangerous to humans."
+    ]
+  },
+  {
+    "id": "9-233",
+    "chapter": 9,
+    "prompt": "サラに一緒に美術館に行きたいかどうか聞いてみるよ。",
+    "answers": [
+      "I’ll ask Sara if she wants to go to the museum with us.",
+      "I’ll ask Sara whether she wants to go to the museum with us."
+    ]
+  },
+  {
+    "id": "9-234",
+    "chapter": 9,
+    "prompt": "科学技術が良いものか悪いものかは，それがどのように使われるかによる。",
+    "answers": [
+      "Whether technology is good or bad depends on how it is used."
+    ]
+  },
+  {
+    "id": "9-235",
+    "chapter": 9,
+    "prompt": "明日は晴れるだろうか。",
+    "answers": [
+      "I wonder if it will be sunny tomorrow.",
+      "I wonder whether it will be sunny tomorrow.",
+      "I am wondering if it will be sunny tomorrow.",
+      "I am wondering whether it will be sunny tomorrow."
+    ]
+  },
+  {
+    "id": "9-236",
+    "chapter": 9,
+    "prompt": "駅に着いたら君にメッセージを送るよ。",
+    "answers": [
+      "I’ll text you when I get to the station.",
+      "I’ll text you when I arrive at the station."
+    ]
+  },
+  {
+    "id": "9-237-1",
+    "chapter": 9,
+    "prompt": "手遅れになる前に気候変動に対処しなければならない。",
+    "answers": [
+      "We must address climate change before it is too late."
+    ]
+  },
+  {
+    "id": "9-237-2",
+    "chapter": 9,
+    "prompt": "服を着替えたら合流するよ。",
+    "answers": [
+      "I’ll join you after I change my clothes.",
+      "I'll join you after I’ve changed my clothes."
+    ]
+  },
+  {
+    "id": "9-238",
+    "chapter": 9,
+    "prompt": "その新しいレストランはまもなく開店するだろう。",
+    "answers": [
+      "It will not be long before the new restaurant opens.",
+      "It won’t be long before the new restaurant opens.",
+      "It will not be long until the new restaurant opens.",
+      "It won’t be long until the new restaurant opens."
+    ]
+  },
+  {
+    "id": "9-239",
+    "chapter": 9,
+    "prompt": "私は８歳の頃から英語を習っている。",
+    "answers": [
+      "I have been learning English since I was eight.",
+      "I have been studying English since I was eight."
+    ]
+  },
+  {
+    "id": "9-240",
+    "chapter": 9,
+    "prompt": "日本の多くの親は就職するまで子どもの面倒を見る。",
+    "answers": [
+      "Many parents in Japan take care of their children until they get a job.",
+      "Many parents in Japan take care of their children till they get a job."
+    ]
+  },
+  {
+    "id": "9-241-1",
+    "chapter": 9,
+    "prompt": "健康を損なって初めて，その価値に気づく。",
+    "answers": [
+      "You do not realize the value of your health until you lose it.",
+      "You will not realize the value of your health until you lose it.",
+      "You do not recognize the value of your health until you lose it.",
+      "You will not recognize the value of your health until you lose it."
+    ]
+  },
+  {
+    "id": "9-241-2",
+    "chapter": 9,
+    "prompt": "健康を損なって初めて，その価値に気づく。",
+    "answers": [
+      "It is not until you lose your health that you realize its value."
+    ]
+  },
+  {
+    "id": "9-242",
+    "chapter": 9,
+    "prompt": "私たちが到着する頃には，コンサートはもう始まっているだろう。",
+    "answers": [
+      "By the time we arrive, the concert will have already started.",
+      "By the time we get there, the concert will have already started."
+    ]
+  },
+  {
+    "id": "9-243",
+    "chapter": 9,
+    "prompt": "子どもたちを巻き込んだ事故について聞くたび胸が痛む。",
+    "answers": [
+      "My heart breaks every time I hear about accidents involving children.",
+      "My heart breaks each time I hear about accidents involving children."
+    ]
+  },
+  {
+    "id": "9-244",
+    "chapter": 9,
+    "prompt": "家に帰ったらすぐに宿題を始めます。",
+    "answers": [
+      "As soon as I get home, I’ll start my homework."
+    ]
+  },
+  {
+    "id": "9-245",
+    "chapter": 9,
+    "prompt": "彼らはビーチに着くとすぐに，海へ飛び込んだ。",
+    "answers": [
+      "The moment they got to the beach, they jumped into the water.",
+      "The moment they arrived at the beach, they jumped into the water.",
+      "The instant they got to the beach, they jumped into the water.",
+      "The instant they arrived at the beach, they jumped into the water.",
+      "The minute they got to the beach, they jumped into the water.",
+      "The minute they arrived at the beach, they jumped into the water."
+    ]
+  },
+  {
+    "id": "9-246-1",
+    "chapter": 9,
+    "prompt": "大雨が降っていなければ，私は毎日，自転車で駅に行く。",
+    "answers": [
+      "I ride my bike to the station every day unless it’s raining heavily."
+    ]
+  },
+  {
+    "id": "9-246-2",
+    "chapter": 9,
+    "prompt": "大雨が降っていなければ，私は毎日，自転車で駅に行く。",
+    "answers": [
+      "I ride my bike to the station every day, except when it’s raining heavily."
+    ]
+  },
+  {
+    "id": "9-247",
+    "chapter": 9,
+    "prompt": "天気が良ければ，私たちは外で何かするつもりだ。",
+    "answers": [
+      "We’ll go do something outside, provided the weather is good.",
+      "We’ll go do something outside, providing the weather is good."
+    ]
+  },
+  {
+    "id": "9-248-1",
+    "chapter": 9,
+    "prompt": "明日，雨が降ったら，君はどうしますか。",
+    "answers": [
+      "Suppose it rains tomorrow, what will you do?",
+      "Supposing it rains tomorrow, what will you do?"
+    ]
+  },
+  {
+    "id": "9-248-2",
+    "chapter": 9,
+    "prompt": "宝くじが当たったら，君はそのお金で何をしますか。",
+    "answers": [
+      "Suppose you won the lottery, what would you do with the money?",
+      "Supposing you won the lottery, what would you do with the money?"
+    ]
+  },
+  {
+    "id": "9-249",
+    "chapter": 9,
+    "prompt": "あなたが世話をするのを約束するという条件で，子犬を買ってあげます。",
+    "answers": [
+      "We’ll buy you a puppy on the condition that you promise to take care of it."
+    ]
+  },
+  {
+    "id": "9-250-1",
+    "chapter": 9,
+    "prompt": "安ければどんなホテルでも構わない。",
+    "answers": [
+      "Any hotel will do as long as it’s cheap.",
+      "Any hotel will do as long as it’s inexpensive."
+    ]
+  },
+  {
+    "id": "9-250-2",
+    "chapter": 9,
+    "prompt": "太陽が輝く限り，太陽エネルギーは利用できる。",
+    "answers": [
+      "As long as the Sun shines, solar energy will be available.",
+      "As long as the Sun is shining, solar energy will be available.",
+      "As long as the Sun keeps shining, solar energy will be available.",
+      "As long as the Sun continues to shine, solar energy will be available."
+    ]
+  },
+  {
+    "id": "9-251",
+    "chapter": 9,
+    "prompt": "私の知る限り，自然食品を食べることは健康に良い。",
+    "answers": [
+      "As far as I know, eating organic food is good for our health.",
+      "So far as I know, eating organic food is good for our health."
+    ]
+  },
+  {
+    "id": "9-252",
+    "chapter": 9,
+    "prompt": "一度自転車の乗り方を覚えると，ずっと忘れない。",
+    "answers": [
+      "Once you learn how to ride a bike, you never forget it.",
+      "Once you know how to ride a bike, you never forget it."
+    ]
+  },
+  {
+    "id": "9-253",
+    "chapter": 9,
+    "prompt": "私たちは平和を望んでいるが，世界中で戦争が起きている。",
+    "answers": [
+      "Although we want peace, there are wars all over the world."
+    ]
+  },
+  {
+    "id": "9-254",
+    "chapter": 9,
+    "prompt": "テクノロジーは私たちをオンラインでつなぐけれど， 私たちに寂しさや孤独を感じさせるものでもある。",
+    "answers": [
+      "Even though technology connects us online, it can also make us feel lonely and isolated."
+    ]
+  },
+  {
+    "id": "9-255",
+    "chapter": 9,
+    "prompt": "たとえもっとリサイクルしたとしても， それでもプラスチックは最後に海に流れ着く。",
+    "answers": [
+      "Even if we recycle more, plastic still ends up in the ocean.",
+      "Even if people recycle more, plastic still ends up in the ocean."
+    ]
+  },
+  {
+    "id": "9-256",
+    "chapter": 9,
+    "prompt": "貧富を問わず，誰もが必要な医療を受けるべきだ。",
+    "answers": [
+      "Whether rich or poor, everyone should have the health care they need.",
+      "Whether they are rich or poor, everyone should have the health care they need.",
+      "Whether they are wealthy or not, everyone should have the health care they need.",
+      "Regardless of their wealth, everyone should have the health care they need."
+    ]
+  },
+  {
+    "id": "9-257-1",
+    "chapter": 9,
+    "prompt": "天然資源には限りがあるので，省エネルギーは重要だ。",
+    "answers": [
+      "Energy conservation is important because our natural resources are limited."
+    ]
+  },
+  {
+    "id": "9-257-2",
+    "chapter": 9,
+    "prompt": "私がボランティアをするのは， １つには新しい人たちと出会うのが楽しいからだ。",
+    "answers": [
+      "I volunteer partly because I enjoy meeting new people."
+    ]
+  },
+  {
+    "id": "9-258",
+    "chapter": 9,
+    "prompt": "彼女は，彼が金持ちだからといって結婚したわけではない。",
+    "answers": [
+      "She did not marry him just because he was rich [wealthy].",
+      "She did not marry him simply because he was rich [wealthy].",
+      "She did not marry him only because he was rich [wealthy].",
+      "She did not marry him merely because he was rich [wealthy]."
+    ]
+  },
+  {
+    "id": "9-259",
+    "chapter": 9,
+    "prompt": "疲れているのだから，しばらく休んだほうがいい。",
+    "answers": [
+      "Since you are tired, you should rest for a while.",
+      "As you are tired, you should rest for a while.",
+      "Because you are tired, you should rest for a while."
+    ]
+  },
+  {
+    "id": "9-260",
+    "chapter": 9,
+    "prompt": "テストが終わったので，リラックスして週末を楽しめる。",
+    "answers": [
+      "Now that the test is over, I can relax and enjoy my weekend.",
+      "Now that the exam is over, I can relax and enjoy my weekend."
+    ]
+  },
+  {
+    "id": "9-261",
+    "chapter": 9,
+    "prompt": "人間が他の動物と違うのは，話したり笑ったりできるという点だ。",
+    "answers": [
+      "Humans differ from other animals in that we can speak and laugh.",
+      "Humans differ from other animals in that we can talk and laugh."
+    ]
+  },
+  {
+    "id": "9-262",
+    "chapter": 9,
+    "prompt": "電車がとても混んでいるので，私は毎朝立たなければならない。",
+    "answers": [
+      "The train is so crowded that I have to stand every morning."
+    ]
+  },
+  {
+    "id": "9-263",
+    "chapter": 9,
+    "prompt": "とても暑い日だったので，私たちは公営プールに泳ぎに行くことにした。",
+    "answers": [
+      "It was such a hot day that we decided to go to the public pool for a swim."
+    ]
+  },
+  {
+    "id": "9-264",
+    "chapter": 9,
+    "prompt": "彼女が音量を上げてくれたので，みんな音声が聞こえた。",
+    "answers": [
+      "She turned up the volume, so that everyone could hear the audio."
+    ]
+  },
+  {
+    "id": "9-265",
+    "chapter": 9,
+    "prompt": "世の中の仕組みを理解するために，さまざまな経験をするべきだ。",
+    "answers": [
+      "We should have a variety of experiences so that we can understand how the world works.",
+      "We should have a variety of experiences so that we will understand how the world works.",
+      "We should have a variety of experiences so that we may understand how the world works."
+    ]
+  },
+  {
+    "id": "9-266-1",
+    "chapter": 9,
+    "prompt": "若いうちにたくさん本を読むべきだ。",
+    "answers": [
+      "We should read a lot of books while we are young.",
+      "We should read a lot of books when we are young."
+    ]
+  },
+  {
+    "id": "9-266-2",
+    "chapter": 9,
+    "prompt": "歩きスマホはたいへん危険だ。",
+    "answers": [
+      "Using a smartphone while walking is very dangerous.",
+      "Using a smartphone when walking is very dangerous."
+    ]
+  },
+  {
+    "id": "9-267",
+    "chapter": 9,
+    "prompt": "ケンはサッカーが上手だ。一方，私はバスケットボールが得意だ。",
+    "answers": [
+      "Ken plays soccer very well, while I am good at basketball.",
+      "Ken plays soccer very well, whereas I am good at basketball."
+    ]
+  },
+  {
+    "id": "9-268",
+    "chapter": 9,
+    "prompt": "手伝う気はあるけれど，今日は十分な時間がない。",
+    "answers": [
+      "While I’m willing to help, I don’t have enough time today.",
+      "While I want to help, I don't have enough time today.",
+      "While I wish to help, I don't have enough time today."
+    ]
+  },
+  {
+    "id": "9-269",
+    "chapter": 9,
+    "prompt": "私たちの計画は思った通りには行かなかった。",
+    "answers": [
+      "Our plan did not work out the way we had expected."
+    ]
+  },
+  {
+    "id": "9-270",
+    "chapter": 9,
+    "prompt": "雨に備えて，私はいつも傘を持って行く。",
+    "answers": [
+      "I always take an umbrella in case it rains.",
+      "I always take an umbrella in case of rain."
+    ]
+  },
+  {
+    "id": "9-271",
+    "chapter": 9,
+    "prompt": "太るといけないから，父は毎日運動をしている。",
+    "answers": [
+      "My father exercises every day for fear that he will gain weight.",
+      "My father exercises every day for fear that he may gain weight.",
+      "My father exercises every day for fear that he might gain weight.",
+      "My father exercises every day for fear that he could gain weight."
+    ]
+  },
+  {
+    "id": "9-272",
+    "chapter": 9,
+    "prompt": "日に焼けるのが嫌なことを除けば，ビーチへ行くのは好きだ。",
+    "answers": [
+      "I like going to the beach, except that I don’t like getting sunburned.",
+      "I like going to the beach, except I don’t like getting sunburned."
+    ]
+  },
+  {
+    "id": "9-273-1",
+    "chapter": 9,
+    "prompt": "科学技術がより進歩するにつれて，社会はますますそれに依存するようになる。",
+    "answers": [
+      "As technology becomes more advanced, society becomes more dependent on it."
+    ]
+  },
+  {
+    "id": "9-273-2",
+    "chapter": 9,
+    "prompt": "ローマにいる時はローマ人のするようにせよ。",
+    "answers": [
+      "When in Rome, do as the Romans do.",
+      "When in Rome, do what the Romans do."
+    ]
+  },
+  {
+    "id": "9-274",
+    "chapter": 9,
+    "prompt": "部屋はそのままにしておいて。後で掃除するから。",
+    "answers": [
+      "Leave the room as it is. I’ll clean it later."
+    ]
+  }
+]
